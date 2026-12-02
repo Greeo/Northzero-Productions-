@@ -3,14 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Authority Suite | HPC Documentation &amp; Preservation Cinematography · Westchester, NY</title>
+    <title>The Authority Suite | Visual Documentation &amp; Production Strategy · Westchester, NY</title>
 
-    <meta name="description" content="High-stakes visual documentation for HPC-regulated properties, landmark compliance, and municipal approvals. Northzero Productions — Ossining Historic Preservation Commission member, serving Westchester County and the Hudson Valley.">
+    <meta name="description" content="High-resolution brand films, product cinematography, architectural films, and visual documentation across Westchester County, the Hudson Valley, and New York City. Based in Ossining, New York.">
+    <link rel="canonical" href="https://northzeroproductions.com/authority.html">
 
     <meta property="og:type"         content="website">
     <meta property="og:url"          content="https://northzeroproductions.com/authority.html">
-    <meta property="og:title"        content="The Authority Suite | HPC Documentation · Westchester &amp; Hudson Valley">
-    <meta property="og:description"  content="Visual documentation for HPC-regulated properties and landmark compliance. Serving Ossining, Westchester County, and the Hudson Valley.">
+    <meta property="og:title"        content="The Authority Suite | Northzero Productions">
+    <meta property="og:description"  content="Films that show how products feel and how spaces work. Serving Ossining, Westchester County, the Hudson Valley, and New York City.">
     <meta property="og:image"        content="https://northzeroproductions.com/og-image.jpg">
     <meta property="og:image:width"  content="1200">
     <meta property="og:image:height" content="630">
@@ -18,8 +19,8 @@
     <meta property="og:site_name"    content="Northzero Productions">
 
     <meta name="twitter:card"        content="summary_large_image">
-    <meta name="twitter:title"       content="The Authority Suite | HPC Documentation · Westchester, NY">
-    <meta name="twitter:description" content="Visual documentation for HPC-regulated properties, landmark compliance, and investor briefings in Westchester and the Hudson Valley.">
+    <meta name="twitter:title"       content="The Authority Suite | Northzero Productions">
+    <meta name="twitter:description" content="Brand films, product cinematography, architectural films, and visual documentation in Westchester County, the Hudson Valley, and New York City.">
     <meta name="twitter:image"       content="https://northzeroproductions.com/og-image.jpg">
 
     <script type="application/ld+json">
@@ -27,22 +28,22 @@
       "@context": "https://schema.org",
       "@type": "Service",
       "name": "The Authority Suite",
-      "serviceType": "Historic Preservation Video Documentation",
-      "description": "High-stakes cinematic documentation for HPC-regulated and landmark properties, investor briefings, and municipal visual strategy across Westchester County and the Hudson Valley.",
-      "provider": { "@id": "https://northzeroproductions.com/#business" },
+      "serviceType": "Architectural & Preservation Visual Documentation",
+      "description": "High-resolution brand films, product cinematography, architectural films, and visual documentation across Westchester County, the Hudson Valley, and New York City.",
+      "provider": { "@id": "https://northzeroproductions.com" },
       "areaServed": [
-        { "@type": "City",   "name": "Ossining" },
-        { "@type": "County", "name": "Westchester County" },
-        { "@type": "Place",  "name": "Hudson Valley" }
+        { "@type": "AdministrativeArea", "name": "Westchester County" },
+        { "@type": "AdministrativeArea", "name": "Hudson Valley" },
+        { "@type": "AdministrativeArea", "name": "New York City" }
       ],
       "audience": {
         "@type": "Audience",
-        "audienceType": "Historic Preservation Commissions, Developers, Architects, Municipal Bodies"
+        "audienceType": "Designers, Makers, Architects, Developers, Property Owners, Municipal Bodies"
       }
     }
     </script>
 
-    <link rel="stylesheet" href="style.css?v=2.2">
+    <link rel="stylesheet" href="style.css?v=5.2">
 
     <style>
         :root {
@@ -63,6 +64,7 @@
                         center/cover;
             text-align: center;
             padding: 0 5%;
+            border-bottom: 1px solid #141414;
         }
 
         .auth-hero h1 {
@@ -72,6 +74,7 @@
             margin-bottom: 20px;
             color: #fff;
             line-height: 1.2;
+            font-weight: 900;
         }
 
         .auth-hero .eyebrow {
@@ -91,12 +94,18 @@
             text-align: center;
         }
 
+        .sub-header-title {
+            display: block;
+            margin-bottom: 25px;
+        }
+
         .auth-intro h2 {
             color: var(--nz-gold);
             text-transform: uppercase;
             letter-spacing: 6px;
             font-size: 0.85rem;
-            margin-bottom: 25px;
+            margin: 0;
+            font-weight: 700;
         }
 
         .auth-intro p {
@@ -122,14 +131,22 @@
             letter-spacing: 4px;
             text-transform: uppercase;
             color: #fff;
-            margin-bottom: 18px;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .auth-specs-card .spec-sub {
+            color: var(--nz-gold);
+            font-weight: 400;
+            letter-spacing: 2px;
+            font-size: 0.68rem;
         }
 
         .auth-specs-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
             gap: 20px;
-            color: #888;
+            color: #9aa0ad;
             font-size: 0.85rem;
             line-height: 1.6;
         }
@@ -173,6 +190,7 @@
             letter-spacing: 4px;
             color: var(--nz-gold);
             margin-bottom: 15px;
+            font-weight: 700;
         }
 
         .tech-cell h4 {
@@ -185,7 +203,7 @@
         }
 
         .tech-cell p { 
-            color: #777; 
+            color: #888e9b; 
             line-height: 1.8; 
             font-size: 0.95rem; 
             font-weight: 300;
@@ -207,16 +225,19 @@
         .cred-primary { 
             flex: 1; 
             min-width: 300px; 
-            max-width: 580px; 
+            max-width: 580px;
+            border-left: 3px solid var(--nz-blue);
+            padding-left: 28px;
         }
 
         .cred-primary-label {
             font-size: 0.65rem;
             letter-spacing: 5px;
             text-transform: uppercase;
-            color: var(--nz-gold);
+            color: #6ea3f7;
             margin-bottom: 15px;
             display: block;
+            font-weight: 700;
         }
 
         .cred-primary-title {
@@ -230,7 +251,7 @@
         }
 
         .cred-primary-body {
-            color: #888;
+            color: #9aa0ad;
             font-size: 0.92rem;
             line-height: 1.9;
             margin-bottom: 25px;
@@ -260,7 +281,7 @@
 
         .cred-item  { text-align: left; }
         .cred-value { display: block; font-size: 1.25rem; letter-spacing: 2px; color: #fff; margin-bottom: 4px; font-weight: 500; }
-        .cred-label { font-size: 0.6rem; text-transform: uppercase; letter-spacing: 3px; color: #555; }
+        .cred-label { font-size: 0.6rem; text-transform: uppercase; letter-spacing: 3px; color: var(--nz-gold); margin-bottom: 6px; font-weight: 600; }
 
         /* --- UNIFIED CONVERSION FOOTER BANNER --- */
         .commission-banner {
@@ -307,7 +328,7 @@
         
         .commission-banner p {
             font-size: 0.95rem;
-            color: #777;
+            color: #888e9b;
             line-height: 1.8;
             max-width: 620px;
             margin-bottom: 35px;
@@ -320,16 +341,36 @@
             justify-content: center;
             gap: 18px;
             flex-wrap: wrap;
-            margin-bottom: 25px;
+            margin-bottom: 22px;
         }
         
         .commission-primary-btn {
             display: inline-block;
             border: 1px solid var(--nz-gold);
-            background: transparent;
-            color: var(--nz-gold);
+            background: var(--nz-gold);
+            color: #000;
             padding: 16px 36px;
             font-size: 0.75rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            text-decoration: none;
+            font-weight: 700;
+            transition: 0.3s ease;
+        }
+        
+        .commission-primary-btn:hover {
+            background: transparent;
+            color: var(--nz-gold);
+            transform: translateY(-2px);
+        }
+        
+        .commission-secondary-btn {
+            display: inline-block;
+            border: 1px solid #333;
+            background: #080808;
+            color: #bbb;
+            padding: 16px 32px;
+            font-size: 0.72rem;
             letter-spacing: 3px;
             text-transform: uppercase;
             text-decoration: none;
@@ -337,35 +378,45 @@
             transition: 0.3s ease;
         }
         
-        .commission-primary-btn:hover {
-            background: var(--nz-gold);
-            color: #000;
-            transform: translateY(-2px);
-        }
-        
-        .commission-secondary-btn {
-            display: inline-block;
-            border: 1px solid #222;
-            background: #080808;
-            color: #888;
-            padding: 16px 32px;
-            font-size: 0.72rem;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            text-decoration: none;
-            transition: 0.3s ease;
-        }
-        
         .commission-secondary-btn:hover {
-            border-color: #444;
+            border-color: var(--nz-gold);
             color: #fff;
+        }
+
+        .call-link {
+            display: inline-block;
+            color: var(--nz-gold);
+            text-decoration: none;
+            font-size: 0.72rem;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.4);
+            padding-bottom: 4px;
+            margin-bottom: 24px;
+            transition: color 0.3s ease, border-color 0.3s ease;
+        }
+
+        .call-link:hover {
+            color: #fff;
+            border-color: #fff;
         }
 
         .commitment-indicator {
             font-size: 0.7rem;
             letter-spacing: 2px;
             text-transform: uppercase;
-            color: #555;
+            color: #666;
+        }
+
+        /* --- SCROLL REVEAL --- */
+        .nz-reveal {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        .nz-reveal.is-visible {
+            opacity: 1;
+            transform: translateY(0);
         }
 
         /* --- MOBILE RESPONSIVE --- */
@@ -375,7 +426,8 @@
             .tech-cell                { padding: 60px 8%; }
             .auth-hero h1             { letter-spacing: 8px; }
             .auth-intro               { padding: 80px 6%; }
-            .credentials-bar          { flex-direction: column; gap: 40px; padding: 70px 6%; }
+            .auth-specs-card          { padding: 28px 22px; }
+            .credentials-bar          { flex-direction: column; gap: 40px; padding: 70px 6%; align-items: flex-start; }
             .cred-supporting          { border-left: none; padding-left: 0; flex-direction: row; flex-wrap: wrap; gap: 25px; }
             .commission-btn-group     { width: 100%; flex-direction: column; }
             .commission-primary-btn, 
@@ -394,11 +446,6 @@
             </div>
         </a>
 
-        <div class="nz-credential-badge" aria-label="Omar A. Greene — Ossining Historic Preservation Commission">
-            <span class="badge-dot" aria-hidden="true"></span>
-            <span class="badge-text">HPC Member · Ossining, NY</span>
-        </div>
-
         <button
             class="hamburger"
             id="hamburger-menu"
@@ -415,9 +462,12 @@
             <div class="dropdown">
                 <a href="all-services.html" class="dropbtn" role="menuitem">Services</a>
                 <div class="dropdown-content">
+                    <a href="all-services.html#brand-commercial">Brand &amp; Commercial Video</a>
+                    <a href="all-services.html#tactile">Product Cinematography</a>
+                    <a href="all-services.html#architectural">Architectural Cinema</a>
+                    <a href="all-services.html#post-production">Editing &amp; Post-Production</a>
+                    <a href="all-services.html#livestream">Livestream Production</a>
                     <a href="authority.html">Authority Suite</a>
-                    <a href="architectural.html">Architectural Cinema</a>
-                    <a href="tactile.html">Tactile Narratives</a>
                     <a href="westchester.html">Westchester &amp; Hudson Valley</a>
                     <a href="architectural.html#real-estate-packages">Estate Cinema Tiers</a>
                     <a href="production-terms.html">FAQ &amp; Terms</a>
@@ -426,26 +476,28 @@
             <a href="about.html" role="menuitem">Lens</a>
             <a href="crewlist.html" role="menuitem">Network</a>
             <a href="journal.html" role="menuitem">Journal</a>
-            <a href="contact.html?service=Authority+Suite" role="menuitem" style="border: 1px solid var(--nz-gold); padding: 10px 20px; color: var(--nz-gold) !important;">Start Project</a>
+            <a href="contact.html?service=documentation" role="menuitem" style="border: 1px solid var(--nz-gold); padding: 10px 20px; color: var(--nz-gold) !important;">Discuss Your Project</a>
         </div>
     </nav>
 
     <main>
         <header class="auth-hero" aria-label="The Authority Suite">
             <div class="hero-content">
-                <p class="eyebrow">Visual Compliance &amp; Municipal Strategy</p>
+                <p class="eyebrow">Visual Compliance &amp; Production Strategy</p>
                 <h1>The Authority Suite</h1>
             </div>
         </header>
 
         <section class="auth-intro" aria-label="Visual compliance and strategy">
-            <h2>Institutional Documentation for Regulated Architecture</h2>
+            <div class="sub-header-title">
+                <h2>Films that show how products feel and how spaces work.</h2>
+            </div>
             <p>
-                Northzero Productions engineers high-resolution visual evidence, diurnal light studies, and compliance films explicitly designed for Historic Preservation Commissions, planning boards, and municipal review authorities.
+                Northzero Productions engineers high-resolution brand films, product cinematography, and architectural films for designers, makers, architects, and property owners. Illustrating visual evidence and diurnal light studies, we focus on texture, material, light, and scale so viewers can see the craft behind what you make.
             </p>
 
             <div class="auth-specs-card">
-                <h3>Evidentiary Technical Specifications</h3>
+                <h3>What We Deliver <span class="spec-sub">(Evidentiary Technical Specifications)</span></h3>
                 <ul class="auth-specs-grid">
                     <li>REC.709 Color-Managed Archival Master Profiles</li>
                     <li>FAA Part 107 Repeatable Orthographic Flight Passes</li>
@@ -453,46 +505,53 @@
                     <li>Secretary of the Interior Standards Visual Alignment</li>
                     <li>Comprehensive Material &amp; Fenestration Close-Up Mapping</li>
                     <li>Hearing-Ready Boardroom Video Packages &amp; Stills</li>
+                    <li>Brand and product films for web, social, and sales use</li>
+                    <li>Close-up detail cinematography of texture, material, and finish</li>
+                    <li>Interior and exterior films of homes, commercial spaces, and built projects</li>
+                    <li>Investor and stakeholder presentation films</li>
+                    <li>Editing and post-production, alone or with a full production</li>
+                    <li>Files sized for your website, social channels, and presentations</li>
                 </ul>
             </div>
         </section>
-
+        
         <section class="tech-grid" aria-label="Service pillars">
             <div class="tech-cell">
                 <h3>Pillar 01</h3>
-                <h4>Historic Documentation</h4>
-                <p>Comprehensive visual recording for Landmark and HPC-regulated properties. We provide the cinematic proof of restoration integrity required for historical tax credits and municipal compliance.</p>
+                <h4>Brand Performance</h4>
+                <p>Films that show what a brand makes and why it matters. We produce brand films and content that carry your products, process, and people across your website, social channels, and sales materials.</p>
             </div>
             <div class="tech-cell">
                 <h3>Pillar 02</h3>
                 <h4>Investor Briefings</h4>
-                <p>Translating complex development blueprints into high-fidelity cinematic walkthroughs. We convert "plans" into "vision," allowing stakeholders to experience the finished asset before ground is broken.</p>
+                <p>Clear, polished films for investor and stakeholder presentations. We show finished or in-progress projects, spaces, and products with the detail and scale a slide deck can't. For projects not yet built, we can combine our footage with your renderings and plans.</p>
             </div>
             <div class="tech-cell">
                 <h3>Pillar 03</h3>
-                <h4>Municipal Visuals</h4>
-                <p>Crafting high-authority visual narratives for public hearings and community board approvals. We specialize in presenting project scale and community impact with absolute clarity.</p>
+                <h4>Product &amp; Tactile Detail</h4>
+                <p>Close, controlled cinematography that shows texture, material, and finish. Made for makers and design-led brands whose value is in how something looks and feels.</p>
             </div>
             <div class="tech-cell">
                 <h3>Pillar 04</h3>
-                <h4>Brand Permanence</h4>
-                <p>Strategic content creation for legacy firms. We document the evolution of your firm's portfolio, ensuring your structural contributions are archived for future generations.</p>
+                <h4>Spaces &amp; Architecture</h4>
+                <p>Films of homes, interiors, commercial spaces, and built projects. We show layout, light, and craft for architects, designers, builders, and property owners.</p>
             </div>
         </section>
 
         <section class="credentials-bar" aria-label="Credentials">
             <div class="cred-primary">
-                <span class="cred-primary-label">Founding Credential</span>
-                <h3 class="cred-primary-title">Historic Preservation Commission</h3>
+                <span class="cred-primary-label">Founder / Member Credentials</span>
+                <h3 class="cred-primary-title">Founder</h3>
                 <p class="cred-primary-body">
-                    Omar A. Greene serves as an alternate member of the Village of Ossining
-                    Historic Preservation Commission — one of the only production principals
-                    in the region with direct institutional standing in preservation governance.
-                    This credential underpins every Authority Suite engagement.
+                    Omar is the founder of Northzero Productions and serves as an alternate member of the Village of Ossining
+                    Historic Preservation Commission — one of the only principals in the region with direct institutional standing 
+                    in preservation governance. He has more than fifteen years of experience in film and television production, 
+                    and continues to advance his work across design, film, and media.
                 </p>
                 <div class="cred-tags">
+                    <span class="cred-tag">Film &amp; TV Production</span>
+                    <span class="cred-tag">FAA Part 107 Pilot</span>
                     <span class="cred-tag">Ossining HPC</span>
-                    <span class="cred-tag">Alternate Member</span>
                     <span class="cred-tag">Village of Ossining, NY</span>
                 </div>
             </div>
@@ -500,35 +559,37 @@
             <div class="cred-supporting">
                 <div class="cred-item">
                     <p class="cred-label">Jurisdiction</p>
-                    <span class="cred-value">Westchester &amp; Tri-State</span>
+                    <span class="cred-value">Westchester, Hudson Valley, NYC &amp; Tri-State</span>
                 </div>
                 <div class="cred-item">
                     <p class="cred-label">Standard</p>
                     <span class="cred-value">HABS / HAER Influence</span>
                 </div>
                 <div class="cred-item">
-                    <p class="cred-label">Sector</p>
-                    <span class="cred-value">Preservation &amp; Development</span>
+                    <p class="cred-label">Services</p>
+                    <span class="cred-value">Brand, Product &amp; Architectural Film</span>
+                </div>
+            </div>
+        </section>
+        
+        <!-- SINGLE HIGH-IMPACT CONVERSION BANNER -->
+        <section class="commission-banner" aria-label="Start a project">
+            <div class="commission-inner">
+                <div class="commission-rule" aria-hidden="true"></div>
+                <span class="commission-tag">Start a Project</span>
+                <h2>Tell Us About Your Project</h2>
+                <p>Share your project details and timeline, and we'll follow up to discuss next steps.</p>
+                <div class="commission-btn-group">
+                    <a href="contact.html?service=documentation" class="commission-primary-btn">Discuss Your Project &rarr;</a>
+                    <a href="work.html" class="commission-secondary-btn">View Selected Work</a>
+                </div>
+                <a href="https://calendly.com/northzeroproductions-info/30min" class="call-link" target="_blank" rel="noopener noreferrer">Or book a 20-minute call &rarr;</a>
+                <div class="commitment-indicator">
+                    <span style="color: var(--nz-gold);">●</span> We'll get back to you within 24 hours · Ossining, NY
                 </div>
             </div>
         </section>
 
-        <!-- SINGLE HIGH-IMPACT CONVERSION BANNER -->
-        <section class="commission-banner" aria-label="Initiate institutional visual documentation">
-            <div class="commission-inner">
-                <div class="commission-rule" aria-hidden="true"></div>
-                <span class="commission-tag">Institutional Rigour</span>
-                <h2>Secure Visual Compliance</h2>
-                <p>HPC hearing documentation, HABS/HAER influence, and high-stakes municipal visual packages delivered for regulatory and investor review.</p>
-                <div class="commission-btn-group">
-                    <a href="contact.html?service=Authority+Suite" class="commission-primary-btn">Initiate Scope Audit &rarr;</a>
-                    <a href="https://calendly.com/northzeroproductions-info/30min" class="commission-secondary-btn" target="_blank" rel="noopener noreferrer">Schedule Briefing Desk</a>
-                </div>
-                <div class="commitment-indicator">
-                    <span style="color: var(--nz-gold);">●</span> Briefs reviewed within 24 hours · Ossining &amp; New York Desks
-                </div>
-            </div>
-        </section>
     </main>
     
     <footer style="padding: 60px 5%; text-align: center; border-top: 1px solid #111; background: #000;">
@@ -541,7 +602,7 @@
                 Production Terms &amp; FAQ
             </a>
             <span style="color: #222;" aria-hidden="true">·</span>
-            <a href="contact.html?service=Authority+Suite" style="color: #666; text-decoration: none; font-size: 0.65rem; letter-spacing: 3px; text-transform: uppercase; transition: color 0.3s;" onmouseover="this.style.color='var(--nz-gold)'" onmouseout="this.style.color='#666'">
+            <a href="contact.html?service=documentation" style="color: #666; text-decoration: none; font-size: 0.65rem; letter-spacing: 3px; text-transform: uppercase; transition: color 0.3s;" onmouseover="this.style.color='var(--nz-gold)'" onmouseout="this.style.color='#666'">
                 Initiate Brief
             </a>
         </div>
@@ -550,7 +611,30 @@
         </p>
     </footer>
 
-    <!-- nav.js handles all hamburger toggle logic -->
-    <script src="nav.js?v=2.0"></script>
+    <!-- nav.js v2.4 handles responsive hamburger menu, keyboard dropdown & active state -->
+    <script src="nav.js?v=2.4" defer></script>
+
+    <!-- Page Interaction Controller -->
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (prefersReducedMotion || !('IntersectionObserver' in window)) return;
+
+        const revealTargets = document.querySelectorAll('.auth-specs-card, .tech-cell, .cred-item');
+        const observer = new IntersectionObserver((entries, obs) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    obs.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+
+        revealTargets.forEach(el => {
+            el.classList.add('nz-reveal');
+            observer.observe(el);
+        });
+    });
+    </script>
 </body>
 </html>
