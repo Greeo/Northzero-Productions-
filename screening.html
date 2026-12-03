@@ -504,7 +504,7 @@
     </button>
 
     <div class="nav-links" id="nav-links-container" role="menubar">
-      <a href="index.html" role="menuitem">Home</a>
+      <a href="index.html" role="menuitem">Agency</a>
       <a href="work.html" role="menuitem">Works</a>
       <div class="dropdown">
         <a href="all-services.html" class="dropbtn" role="menuitem">Services</a>
@@ -554,7 +554,7 @@
         <div class="up-next-overlay" id="up-next-overlay" role="region" aria-label="Recommended next video">
           <div class="up-next-card">
             <span class="up-next-kicker" id="up-next-kicker">Up Next · Similar Discipline</span>
-            <h3 id="up-next-title">Architectural &amp; Estate Cinema</h3>
+            <h3 id="up-next-title">The Modern Estate</h3>
             <p id="up-next-desc">Continue watching related cinematography from Northzero Productions.</p>
             <div class="up-next-actions">
               <button type="button" class="cta-btn" id="play-next-btn">Play Suggested Video &rarr;</button>
@@ -599,7 +599,7 @@
       </div>
     </div>
 
-    <!-- ORGANIZED DIRECTORY OF REELS & SELECTED WORKS -->
+    <!-- ORGANIZED DIRECTORY OF REELS & ALL 8 WORKS -->
     <section class="catalog-section" aria-label="Select a reel or project to watch">
       <div class="catalog-header">
         <div>
@@ -613,12 +613,11 @@
           <button type="button" class="filter-btn" data-filter="architectural">Architectural</button>
           <button type="button" class="filter-btn" data-filter="commercial">Commercial</button>
           <button type="button" class="filter-btn" data-filter="tactile">Product &amp; Tactile</button>
+          <button type="button" class="filter-btn" data-filter="authority">Authority Suite</button>
         </div>
       </div>
 
-      <div class="video-catalog-grid" id="video-catalog-grid">
-        <!-- Cards rendered & bound via catalog data below -->
-      </div>
+      <div class="video-catalog-grid" id="video-catalog-grid"></div>
     </section>
   </main>
 
@@ -629,7 +628,7 @@
   <script src="nav.js?v=2.4" defer></script>
   <script>
   document.addEventListener('DOMContentLoaded', () => {
-      // --- ORGANIZED CATALOG OF SHOWREELS & SELECTED WORKS ---
+      // --- COMPLETE SYNCED CATALOG: FLAGSHIP REEL + ALL 8 WORK.HTML PROJECTS ---
       const VIDEO_CATALOG = [
           {
               id: 'flagship-reel',
@@ -647,79 +646,124 @@
               serviceSlug: ''
           },
           {
-              id: 'estate-reel',
-              sourceType: 'youtube',
-              ytId: 'AVN2N2hopGk',
-              poster: 'regan-estates.jpg',
-              badge: 'Discipline Reel',
-              categories: ['reels', 'architectural'],
-              primaryCategory: 'architectural',
-              categoryLabel: 'Architectural & Property Films · Selected Reel',
-              title: 'Architectural & Estate Cinema',
-              description: 'Interior spatial movement, natural diurnal light studies, and exterior property cinematography crafted for architects, builders, and luxury estates.',
-              discipline: 'Architectural & Residential Estate Cinema',
-              capture: 'Stabilized Cinema Motion & Aerial Capture',
-              serviceSlug: 'architectural'
-          },
-          {
               id: 'dmj-sofrito',
               sourceType: 'youtube',
               ytId: '6s24MSYLMQA',
               poster: 'https://i.ytimg.com/vi/6s24MSYLMQA/hqdefault.jpg',
-              badge: 'Selected Work',
+              badge: 'Commercial & Culinary',
               categories: ['commercial'],
               primaryCategory: 'commercial',
-              categoryLabel: 'Brand & Commercial Video · Client Showcase',
-              title: 'Commercial Showcase: DMJ Sofrito',
-              description: 'High-contrast commercial culinary production highlighting preparation craft, kinetic lighting, and brand storytelling.',
+              categoryLabel: 'Brand & Commercial Video · DMJ Sofrito',
+              title: 'Cooking With DMJ Sofrito',
+              description: 'Macro culinary cinema, natural color grade, and sensory movement for regional brand distribution.',
               discipline: 'Commercial & Culinary Cinematography',
-              capture: 'Studio & Location Commercial Lighting',
+              capture: 'Probe Cinema Macro Lenses & High Frame Rate Motion',
               serviceSlug: 'brand-commercial'
           },
           {
-              id: 'tactile-reel',
+              id: 'modern-estate',
               sourceType: 'youtube',
               ytId: 'AVN2N2hopGk',
-              poster: 'https://images.unsplash.com/photo-1719368472026-dc26f70a9b76?q=80&w=900',
-              badge: 'Discipline Reel',
+              poster: 'https://i.ytimg.com/vi/AVN2N2hopGk/hqdefault.jpg',
+              badge: 'Architectural Cinema',
+              categories: ['reels', 'architectural'],
+              primaryCategory: 'architectural',
+              categoryLabel: 'Architectural & Property Films · Residential Estate',
+              title: 'The Modern Estate',
+              description: '4K aerial & spatial interior cinema for a multi-acre Hudson River estate.',
+              discipline: 'Architectural & Luxury Estate Cinema',
+              capture: '2-Day Principal Photography & Twilight Aerial Cinema',
+              serviceSlug: 'architectural'
+          },
+          {
+              id: 'adrienne-fashion',
+              sourceType: 'youtube',
+              ytId: 'xOAFWcR3esw',
+              poster: 'https://i.ytimg.com/vi/xOAFWcR3esw/hqdefault.jpg',
+              badge: 'Tactile Narrative',
               categories: ['reels', 'tactile'],
               primaryCategory: 'tactile',
-              categoryLabel: 'Product Cinematography · Material Study',
-              title: 'Product & Tactile Detail',
-              description: 'Controlled macro lighting and surface texture studies engineered to communicate physical craftsmanship, grain, and finish.',
-              discipline: 'Macro Product & Material Cinematography',
-              capture: 'Macro Cinema Optics & Controlled Key Lighting',
+              categoryLabel: 'Product Cinematography · Luxury Apparel',
+              title: 'Adrienne Fashion',
+              description: 'Textile-focus campaign and natural-light motion study for luxury ready-to-wear.',
+              discipline: 'Tactile Narrative & Apparel Cinematography',
+              capture: 'Macro Cinema Optics & High-Speed Frame Rates',
               serviceSlug: 'tactile'
           },
           {
-              id: 'aerial-documentation',
+              id: 'housing-plus',
               sourceType: 'youtube',
-              ytId: 'AVN2N2hopGk',
-              poster: 'https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=900',
-              badge: 'Selected Work',
-              categories: ['architectural'],
-              primaryCategory: 'architectural',
-              categoryLabel: 'Authority Suite · Site & Aerial Context',
-              title: 'FAA Part 107 Aerial & Site Documentation',
-              description: 'Repeatable aerial passes and environmental context documentation supporting architects, property owners, and project teams.',
-              discipline: 'Aerial & Institutional Visual Documentation',
-              capture: 'FAA Part 107 Certified Drone Operations',
+              ytId: '4c1LY4C5K-A',
+              poster: 'https://i.ytimg.com/vi/4c1LY4C5K-A/hqdefault.jpg',
+              badge: 'Authority Narrative',
+              categories: ['authority'],
+              primaryCategory: 'authority',
+              categoryLabel: 'Authority Suite · Civic & Institutional',
+              title: 'Housing Plus',
+              description: 'Institutional documentary and public-trust visual assets for civic development.',
+              discipline: 'Institutional Documentary & Visual Strategy',
+              capture: 'Multi-Stakeholder Location Interviews & Archival Integration',
               serviceSlug: 'documentation'
           },
           {
-              id: 'brand-narrative',
+              id: 'design-texture',
               sourceType: 'youtube',
-              ytId: '6s24MSYLMQA',
-              poster: 'https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=900',
-              badge: 'Selected Work',
-              categories: ['commercial', 'reels'],
-              primaryCategory: 'commercial',
-              categoryLabel: 'Brand & Commercial Video · Profile',
-              title: 'Brand & Founder Narrative Reel',
-              description: 'Story-driven brand films communicating craft, leadership, and operations across web, social, and stakeholder presentations.',
-              discipline: 'Brand Documentary & Commercial Production',
-              capture: 'Multi-Camera Production & Post-Finishing',
-              serviceSlug: 'brand-commercial'
+              ytId: 'ONyk8VokO2k',
+              poster: 'https://i.ytimg.com/vi/ONyk8VokO2k/hqdefault.jpg',
+              badge: 'Macro Study',
+              categories: ['reels', 'tactile'],
+              primaryCategory: 'tactile',
+              categoryLabel: 'Product Cinematography · Material Detail',
+              title: 'Design & Texture',
+              description: 'Close-focus material cinematography highlighting fine tactile finishing.',
+              discipline: 'Macro Product & Surface Cinematography',
+              capture: 'Studio Macro Stage & Calibrated Probe Optics',
+              serviceSlug: 'tactile'
+          },
+          {
+              id: 'culinary-craft',
+              sourceType: 'youtube',
+              ytId: 'QshtoadJsac',
+              poster: 'https://i.ytimg.com/vi/QshtoadJsac/hqdefault.jpg',
+              badge: 'Artisan Study',
+              categories: ['tactile', 'commercial'],
+              primaryCategory: 'tactile',
+              categoryLabel: 'Tactile & Hospitality · Culinary Process',
+              title: 'Culinary Craft',
+              description: 'Atmospheric process documentation capturing texture, heat, and plating.',
+              discipline: 'Artisan Process & Hospitality Cinematography',
+              capture: 'Kitchen Floor Cinema & Natural Foley Audio',
+              serviceSlug: 'tactile'
+          },
+          {
+              id: 'visual-rhythm',
+              sourceType: 'youtube',
+              ytId: 'UV3Lvew15fs',
+              poster: 'https://i.ytimg.com/vi/UV3Lvew15fs/hqdefault.jpg',
+              badge: 'Lighting Architecture',
+              categories: ['architectural'],
+              primaryCategory: 'architectural',
+              categoryLabel: 'Architectural Cinema · Lighting Study',
+              title: 'Visual Rhythm',
+              description: 'Choreographed studio lighting and architectural form in motion.',
+              discipline: 'Architectural Lighting & Motion Study',
+              capture: 'Motorized Slider Control & Dimmer Synchronization',
+              serviceSlug: 'architectural'
+          },
+          {
+              id: 'global-tech',
+              sourceType: 'youtube',
+              ytId: 'U_s0PDP123c',
+              poster: 'https://i.ytimg.com/vi/U_s0PDP123c/hqdefault.jpg',
+              badge: 'Institutional Strategy',
+              categories: ['reels', 'authority', 'commercial'],
+              primaryCategory: 'authority',
+              categoryLabel: 'Authority Suite · Enterprise Profile',
+              title: 'Global Tech',
+              description: 'Executive brand anthem and compliance-reviewed enterprise profile.',
+              discipline: 'Executive Profiling & Enterprise Brand Film',
+              capture: 'On-Location Facility Capture & Motion Graphics',
+              serviceSlug: 'documentation'
           }
       ];
 
@@ -743,14 +787,14 @@
       const catalogGrid = document.getElementById('video-catalog-grid');
 
       let currentVideo = VIDEO_CATALOG[0];
-      let recommendedVideo = VIDEO_CATALOG[1];
+      let recommendedVideo = VIDEO_CATALOG[2];
       const watchedIds = new Set([VIDEO_CATALOG[0].id]);
 
       let ytPlayer = null;
       let ytApiReady = false;
       let pendingYtVideo = null;
 
-      // --- LOAD YOUTUBE IFRAME API FOR RELIABLE END-OF-VIDEO DETECTION ---
+      // --- LOAD YOUTUBE IFRAME API FOR END-OF-VIDEO DETECTION ---
       const ytScript = document.createElement('script');
       ytScript.src = 'https://www.youtube.com/iframe_api';
       document.head.appendChild(ytScript);
@@ -793,33 +837,36 @@
 
       // --- FIND SIMILAR VIDEO SUGGESTION WHEN CURRENT VIDEO ENDS ---
       function getSimilarVideo(finishedItem) {
-          // 1. Prefer an unwatched video in the same primaryCategory
           let match = VIDEO_CATALOG.find(v =>
               v.id !== finishedItem.id &&
               !watchedIds.has(v.id) &&
               v.primaryCategory === finishedItem.primaryCategory
           );
-          // 2. Otherwise any video in the same primaryCategory
           if (!match) {
               match = VIDEO_CATALOG.find(v =>
                   v.id !== finishedItem.id &&
                   v.primaryCategory === finishedItem.primaryCategory
               );
           }
-          // 3. Otherwise next unwatched video in catalog
           if (!match) {
               match = VIDEO_CATALOG.find(v => v.id !== finishedItem.id && !watchedIds.has(v.id));
           }
-          // 4. Fallback to first other video
           return match || VIDEO_CATALOG.find(v => v.id !== finishedItem.id) || VIDEO_CATALOG[0];
       }
 
       function showSimilarRecommendation() {
           recommendedVideo = getSimilarVideo(currentVideo);
           const sameDiscipline = recommendedVideo.primaryCategory === currentVideo.primaryCategory;
+          const catLabels = {
+              architectural: 'Architectural & Estate',
+              commercial: 'Brand & Commercial',
+              tactile: 'Product & Tactile',
+              authority: 'Authority Suite'
+          };
+          const readableCat = catLabels[recommendedVideo.primaryCategory] || 'Northzero Archive';
           upNextKicker.textContent = sameDiscipline
-              ? `Similar in ${recommendedVideo.primaryCategory.toUpperCase()} · Up Next`
-              : 'Recommended Next · Northzero Archive';
+              ? `Similar in ${readableCat} · Up Next`
+              : `Recommended Next · ${readableCat}`;
           upNextTitle.textContent = recommendedVideo.title;
           upNextDesc.textContent = recommendedVideo.description;
           upNextOverlay.classList.add('visible');
@@ -835,7 +882,6 @@
           watchedIds.add(item.id);
           hideRecommendation();
 
-          // Update Metadata & Specs
           activeCatLabel.textContent = item.categoryLabel;
           activeTitle.textContent = item.title;
           activeDesc.textContent = item.description;
@@ -845,7 +891,6 @@
               ? `contact.html?service=${encodeURIComponent(item.serviceSlug)}`
               : 'contact.html';
 
-          // Switch Player Source seamlessly in same stage
           if (item.sourceType === 'mp4') {
               if (ytPlayer && typeof ytPlayer.stopVideo === 'function') {
                   ytPlayer.stopVideo();
@@ -867,7 +912,6 @@
               mountOrLoadYouTube(item, autoStart);
           }
 
-          // Highlight active card in directory
           document.querySelectorAll('.catalog-card').forEach(card => {
               const isCurrent = card.dataset.id === item.id;
               card.classList.toggle('is-current', isCurrent);
@@ -882,7 +926,6 @@
           }
       }
 
-      // Native MP4 ended & play listeners
       mp4Player.addEventListener('ended', showSimilarRecommendation);
       mp4Player.addEventListener('play', hideRecommendation);
 
