@@ -94,7 +94,7 @@
             font-family: var(--font-main);
         }
 
-        /* --- HERO SLIDER (Original structure & glitch effect) --- */
+        /* --- HERO SLIDER --- */
         .slider-container {
             position: relative;
             height: 100vh;
@@ -168,7 +168,6 @@
             font-weight: 900;
         }
 
-        /* Calibrated for Slide 1's concise headline so ::before and ::after stay aligned */
         .slide-1 .slide-content h1 {
             font-size: clamp(1.85rem, 5vw, 3.4rem);
             letter-spacing: 7px;
@@ -265,12 +264,29 @@
             position: relative; overflow: hidden;
             background-size: cover; background-position: center;
             transition: 0.4s ease;
+            display: block;
+            text-decoration: none;
+            color: inherit;
         }
 
         .bento-item:hover  { border-color: var(--nz-gold); transform: translateY(-3px); }
         .bento-item.large  { grid-row: span 2; }
-        .bento-text        { position: absolute; bottom: 25px; left: 25px; z-index: 25; pointer-events: none; }
+        .bento-text        { position: absolute; bottom: 25px; left: 25px; right: 20px; z-index: 25; pointer-events: none; }
         .bento-text h3     { font-size: 0.85rem; letter-spacing: 2px; text-transform: uppercase; color: #fff; margin: 0; font-weight: 700; }
+
+        .bento-card-cta {
+            display: inline-block;
+            margin-top: 12px;
+            font-size: 0.62rem;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            color: var(--nz-gold);
+            font-weight: 700;
+            transition: transform 0.3s ease;
+        }
+        .bento-item:hover .bento-card-cta {
+            transform: translateX(4px);
+        }
 
         /* Scoped strictly inside the showreel block */
         #regan-showreel {
@@ -421,6 +437,14 @@
           border-color: rgba(223, 168, 55, 0.8);
           box-shadow: 0 0 18px rgba(223, 168, 55, 0.15);
         }
+
+        /* --- CLIENT FEEDBACK / PROOF STRIP --- */
+        .proof-strip { padding: 90px 5%; background: #000; border-top: 1px solid #111; text-align: center; }
+        .proof-inner { max-width: 760px; margin: 0 auto; }
+        .proof-tag { color: var(--nz-gold); font-size: 0.65rem; letter-spacing: 5px; text-transform: uppercase; display: block; margin-bottom: 14px; font-weight: 600; }
+        .proof-stars { color: var(--nz-gold); font-size: 0.9rem; letter-spacing: 4px; margin-bottom: 20px; }
+        .proof-quote { font-size: clamp(1.1rem, 2.5vw, 1.5rem); line-height: 1.7; color: #fff; font-weight: 300; margin: 0 0 20px; }
+        .proof-attrib { font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; color: #777; margin: 0; }
 
         /* --- LEAD MAGNET STRIP --- */
         .lead-magnet-strip {
@@ -813,7 +837,7 @@
             </div>
             <div class="bento-grid-fixed"> 
                 
-                <!-- 1. REGAN ESTATES SHOWREEL ITEM -->
+                <!-- 1. NORTHZERO SHOWREEL ITEM -->
                 <div 
                     class="bento-item large" 
                     id="regan-showreel"
@@ -857,13 +881,9 @@
                     <button class="showreel-sound-btn" id="showreel-sound-btn" aria-label="Toggle Mute" style="display: none;">
                         <span id="sound-text">Unmute</span>
                     </button>
-
-                           
-
-
                     
                     <div class="bento-text">
-                        <span class="bento-sub">Brand & Commercial Video · Product Cinematography · Architectural & Property Films</span>
+                        <span class="bento-sub">Brand &amp; Commercial Video · Product Cinematography · Architectural &amp; Property Films</span>
                         <h3>NORTHZERO SHOWREEL</h3>
                         <p class="bento-desc">Selected work from across Westchester, the Hudson Valley, and New York City. 
                                               4K aerial mapping &amp; interior spatial cinema.
@@ -871,28 +891,42 @@
                     </div>
                 </div>
                 
-                <!-- 2. TACTILE CROC -->
-                <div class="bento-item" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1719368472026-dc26f70a9b76?q=80&w=800');">
+                <!-- 2. FEATURED WORK: COOKING WITH DMJ SOFRITO -->
+                <a href="screening.html?video=dmj-sofrito" class="bento-item" style="background-image: linear-gradient(rgba(0,0,0,0.28), rgba(0,0,0,0.88)), url('https://i.ytimg.com/vi/6s24MSYLMQA/maxresdefault.jpg');" aria-label="Watch Cooking With DMJ Sofrito in Screening Room">
                     <div class="bento-text">
-                        <span class="bento-sub">Tactile Narrative · Material Study</span>
-                        <h3>Tactile: Croc</h3>
-                        <p class="bento-desc">Macro cinema study capturing physical craft, leather grain, and structural detail for luxury retail and commercial campaigns.</p>
+                        <span class="bento-sub">Brand &amp; Commercial · Culinary Campaign</span>
+                        <h3>Cooking With DMJ Sofrito</h3>
+                        <p class="bento-desc">Macro culinary cinema, natural color grade, and sensory movement produced for regional brand rollout and digital distribution.</p>
+                        <span class="bento-card-cta">Screen Film &rarr;</span>
                     </div>
-                </div>
+                </a>
 
-                <!-- 3. ARCHIVAL STRATEGY -->
-                <div class="bento-item" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=800');">
+                <!-- 3. FEATURED WORK: THE MODERN ESTATE -->
+                <a href="screening.html?video=modern-estate" class="bento-item" style="background-image: linear-gradient(rgba(0,0,0,0.28), rgba(0,0,0,0.88)), url('https://i.ytimg.com/vi/AVN2N2hopGk/maxresdefault.jpg');" aria-label="Watch The Modern Estate in Screening Room">
                     <div class="bento-text">
-                        <span class="bento-sub">Authority Suite · Institutional Heritage</span>
-                        <h3>Archival Strategy</h3>
-                        <p class="bento-desc">Legacy brand compliance packages and archival narrative films engineered for CEO Heritage, profiles, landmarks and public institutions.</p>
+                        <span class="bento-sub">Architectural Cinema · Hudson River Estate</span>
+                        <h3>The Modern Estate</h3>
+                        <p class="bento-desc">4K aerial mapping and diurnal interior cinematography capturing spatial flow and architectural permanence across 14 acres.</p>
+                        <span class="bento-card-cta">Screen Film &rarr;</span>
                     </div>
-                </div>
+                </a>
                 <a href="screening.html" class="action-btn">Watch Cinema Reel</a>
             </div>
         </section>
 
-        <!-- Four-Service Overview (Added directly after Selected Work using existing 4-column layout) -->
+        <!-- Client Feedback Strip -->
+        <section class="proof-strip" aria-label="Client feedback">
+            <div class="proof-inner">
+                <span class="proof-tag">Client Feedback</span>
+                <div class="proof-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <blockquote class="proof-quote">
+                    &ldquo;I love your work! I look forward to working with you again!&rdquo;
+                </blockquote>
+                <p class="proof-attrib">Marquette H., Partner &amp; Manager, K&amp;P Lounge &middot; Verified Google Review</p>
+            </div>
+        </section>
+
+        <!-- Four-Service Overview -->
         <section class="engagements-strip" id="services-overview" aria-label="Core Services Overview" style="background: #000;">
             <div class="engagements-inner">
                 <span class="eng-tag">Core Capabilities</span>
@@ -998,7 +1032,7 @@
             </div>
         </section>
         
-        <!-- What Every Engagement Includes Strip (Preserved unchanged) -->
+        <!-- What Every Engagement Includes Strip -->
         <section class="engagements-strip" aria-label="Production standards and deliverables">
             <div class="engagements-inner">
                 <span class="eng-tag">Commission Standards</span>
@@ -1068,7 +1102,7 @@
     <!-- nav.js handles all hamburger toggle logic -->
     <script src="nav.js?v=2.4" defer></script>
 
-    <!-- Page Interaction Controller (Original showreel & slider scripts) -->
+    <!-- Page Interaction Controller -->
     <script>
     document.addEventListener('DOMContentLoaded', () => {
         // --- SHOWREEL VIDEO CONTROLLER ---
