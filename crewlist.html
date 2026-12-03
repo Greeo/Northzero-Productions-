@@ -6,6 +6,7 @@
     <title>Crew Roster &amp; Production Network | Northzero Productions</title>
 
     <meta name="description" content="Northzero Productions Regional Production Network &amp; Vetted Crew Directory. Access specialized cinematographers, gaffers, editors, and audio engineers across Westchester County and the NYC Metro area.">
+    <link rel="canonical" href="https://northzeroproductions.com/crewlist.html">
 
     <!-- OpenGraph Meta Tags -->
     <meta property="og:type" content="website">
@@ -23,7 +24,7 @@
     <meta name="twitter:image" content="https://northzeroproductions.com/og-image.jpg">
 
     <!-- External Site Stylesheet -->
-    <link rel="stylesheet" href="style.css?v=2.2">
+    <link rel="stylesheet" href="style.css?v=5.2">
 
     <style>
         :root {
@@ -56,7 +57,7 @@
             background-color: var(--bg-dark);
             background-image: 
                 radial-gradient(circle at 15% 15%, rgba(212, 175, 55, 0.06) 0%, transparent 45%),
-                radial-gradient(circle at 85% 85%, rgba(0, 71, 171, 0.05) 0%, transparent 45%),
+                radial-gradient(circle at 85% 85%, rgba(0, 71, 171, 0.08) 0%, transparent 45%),
                 linear-gradient(rgba(26, 30, 38, 0.25) 1px, transparent 1px),
                 linear-gradient(90deg, rgba(26, 30, 38, 0.25) 1px, transparent 1px);
             background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
@@ -113,6 +114,7 @@
             color: var(--nz-white);
             text-transform: uppercase;
             line-height: 1.15;
+            margin: 0;
         }
 
         .brand-subtitle {
@@ -134,6 +136,7 @@
         .stat-card {
             background: var(--card-bg);
             border: 1px solid var(--border-color);
+            border-top: 2px solid var(--nz-blue);
             padding: 22px 26px;
             border-radius: 4px;
             backdrop-filter: blur(10px);
@@ -176,6 +179,7 @@
             font-size: 0.95rem;
             line-height: 1.8;
             font-weight: 300;
+            margin: 0;
         }
 
         .tab-container {
@@ -218,6 +222,7 @@
             display: none;
             background: var(--card-bg);
             border: 1px solid var(--border-color);
+            border-top: 2px solid var(--nz-blue);
             border-radius: 4px;
             padding: 28px;
             min-height: 700px;
@@ -244,6 +249,8 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
         }
 
         .embed-wrapper {
@@ -274,6 +281,7 @@
         .compliance-card {
             background: #05070a;
             border: 1px solid var(--border-color);
+            border-left: 2px solid var(--nz-blue);
             padding: 28px;
             border-radius: 4px;
         }
@@ -283,14 +291,14 @@
             letter-spacing: 2.5px;
             text-transform: uppercase;
             color: var(--nz-gold);
-            margin-bottom: 15px;
+            margin: 0 0 15px;
         }
 
         .compliance-card p {
             font-size: 0.88rem;
             color: #999;
             line-height: 1.8;
-            margin-bottom: 18px;
+            margin: 0 0 18px;
             font-weight: 300;
         }
 
@@ -329,7 +337,7 @@
             letter-spacing: 3px;
             text-transform: uppercase;
             color: #fff;
-            margin-bottom: 12px;
+            margin: 0 0 12px;
         }
 
         .compliance-box-action p {
@@ -382,7 +390,7 @@
             color: #fff;
             font-weight: 700;
             line-height: 1.3;
-            margin-bottom: 20px;
+            margin: 0 0 20px;
         }
         
         .commission-banner p {
@@ -390,7 +398,7 @@
             color: #777;
             line-height: 1.8;
             max-width: 620px;
-            margin-bottom: 35px;
+            margin: 0 0 35px;
             font-weight: 300;
         }
         
@@ -406,20 +414,20 @@
         .commission-primary-btn {
             display: inline-block;
             border: 1px solid var(--nz-gold);
-            background: transparent;
-            color: var(--nz-gold);
+            background: var(--nz-gold);
+            color: #000;
             padding: 16px 36px;
             font-size: 0.75rem;
             letter-spacing: 3px;
             text-transform: uppercase;
             text-decoration: none;
-            font-weight: 600;
+            font-weight: 700;
             transition: 0.3s ease;
         }
         
         .commission-primary-btn:hover {
-            background: var(--nz-gold);
-            color: #000;
+            background: transparent;
+            color: var(--nz-gold);
             transform: translateY(-2px);
         }
         
@@ -437,7 +445,7 @@
         }
         
         .commission-secondary-btn:hover {
-            border-color: #444;
+            border-color: var(--nz-gold);
             color: #fff;
         }
 
@@ -453,7 +461,7 @@
             .tab-btn { width: 100%; text-align: center; }
             .commission-btn-group { width: 100%; flex-direction: column; }
             .commission-primary-btn, 
-            .commission-secondary-btn { width: 100%; text-align: center; }
+            .commission-secondary-btn { width: 100%; text-align: center; box-sizing: border-box; }
         }
     </style>
 </head>
@@ -469,11 +477,6 @@
             </div>
         </a>
 
-        <div class="nz-credential-badge" aria-label="Omar A. Greene — Ossining Historic Preservation Commission">
-            <span class="badge-dot" aria-hidden="true"></span>
-            <span class="badge-text">HPC Member · Ossining, NY</span>
-        </div>
-
         <button
             class="hamburger"
             id="hamburger-menu"
@@ -485,7 +488,7 @@
         </button>
 
         <div class="nav-links" id="nav-links-container" role="menubar">
-            <a href="index.html" role="menuitem">Home</a>
+            <a href="index.html" role="menuitem">Agency</a>
             <a href="work.html" role="menuitem">Works</a>
             <div class="dropdown">
                 <a href="all-services.html" class="dropbtn" role="menuitem">Services</a>
@@ -502,138 +505,140 @@
                 </div>
             </div>
             <a href="about.html" role="menuitem">Lens</a>
-            <a href="crewlist.html" role="menuitem">Network</a>
+            <a href="crewlist.html" role="menuitem" style="color: var(--nz-gold); font-weight: 700;">Network</a>
             <a href="journal.html" role="menuitem">Journal</a>
             <a href="contact.html" role="menuitem" style="border: 1px solid var(--nz-gold); padding: 10px 20px; color: var(--nz-gold) !important;">Discuss Your Project</a>
         </div>
     </nav>
 
-    <!-- CREW HUB PORTAL CONTENT -->
-    <main class="crew-hub-section">
-        <div class="container">
-            
-            <div class="status-badge">
-                <span class="pulse-dot"></span> Active Roster &bull; Westchester &amp; NYC Metro
-            </div>
-
-            <header class="page-header">
-                <h1 class="brand-title">Production Network</h1>
-                <div class="brand-subtitle">Specialized Cinematography &amp; Technical Crew Directory</div>
-            </header>
-
-            <div class="stats-ribbon">
-                <div class="stat-card">
-                    <div class="stat-number">150<span>+</span></div>
-                    <div class="stat-label">Vetted Crew Specialists</div>
-                </div>
-                <div class="stat-card">
-                    <div class="stat-number">4K<span>/</span>8K</div>
-                    <div class="stat-label">Cinema Rig Standards</div>
-                </div>
-                <div class="stat-card">
-                    <div class="stat-number">24<span>hr</span></div>
-                    <div class="stat-label">Roster Dispatch Response</div>
-                </div>
-            </div>
-
-            <div class="intro-summary">
-                <p><strong>Production Network Hub:</strong> Northzero Productions maintains an active registry of vetted DPs, Gaffers, Audio Engineers, Editors, and FAA Part 107 Drone Operators. Use the portal below to apply for upcoming architectural and commercial calls, access the directory, or review project onboarding protocols.</p>
-            </div>
-
-            <div class="tab-container" role="tablist">
-                <button class="tab-btn active" id="tab-apply" role="tab" aria-selected="true" aria-controls="apply-panel" onclick="switchTab('apply-panel', this)">01 / Apply to Roster</button>
-                <button class="tab-btn" id="tab-directory" role="tab" aria-selected="false" aria-controls="directory-panel" onclick="switchTab('directory-panel', this)">02 / Crew Directory</button>
-                <button class="tab-btn" id="tab-compliance" role="tab" aria-selected="false" aria-controls="compliance-panel" onclick="switchTab('compliance-panel', this)">03 / Onboarding &amp; COI</button>
-            </div>
-
-            <!-- TAB 1: REGISTRATION (GATE 1) -->
-            <div id="apply-panel" class="panel active" role="tabpanel" aria-labelledby="tab-apply">
-                <div class="section-title">
-                    <span>Crew Intake &amp; Capabilities Registration</span>
-                    <span style="font-size: 0.7rem; color: var(--text-muted); text-transform: none; letter-spacing: 1px;">Encrypted &bull; Direct Sync</span>
-                </div>
-                <div class="embed-wrapper">
-                    <div style="width:100%;height:100%;min-height:800px;" data-fillout-id="39AA2i7CKNus" data-fillout-embed-type="standard" data-fillout-inherit-parameters data-fillout-dynamic-resize></div>
-                    <script src="https://server.fillout.com/embed/v1/"></script>
-                </div>
-            </div>
-
-            <!-- TAB 2: ROSTER DIRECTORY -->
-            <div id="directory-panel" class="panel" role="tabpanel" aria-labelledby="tab-directory">
-                <div class="section-title">
-                    <span>Vetted Specialists &amp; Production Roster</span>
-                    <span style="font-size: 0.7rem; color: var(--text-muted); text-transform: none; letter-spacing: 1px;">Real-Time Availability</span>
-                </div>
-                <div class="embed-wrapper">
-                   <iframe src="https://brooks59819.softr.app" title="Northzero Crew Directory" loading="lazy"></iframe>
-                </div>
-            </div>
-
-            <!-- TAB 3: GATE 2 ONBOARDING (W-9 / COI) -->
-            <div id="compliance-panel" class="panel" role="tabpanel" aria-labelledby="tab-compliance">
-                <div class="section-title">
-                    <span>Project Engagement &amp; Legal Compliance (Gate 2)</span>
-                    <span style="font-size: 0.7rem; color: var(--text-muted); text-transform: none; letter-spacing: 1px;">Mandatory Before Call Time</span>
+    <main>
+        <!-- CREW HUB PORTAL CONTENT -->
+        <section class="crew-hub-section">
+            <div class="container">
+                
+                <div class="status-badge">
+                    <span class="pulse-dot"></span> Active Roster &bull; Westchester &amp; NYC Metro
                 </div>
 
-                <div class="compliance-grid">
-                    <div class="compliance-card">
-                        <h3>1. Tax Verification (W-9)</h3>
-                        <p>All independent contractors must provide an executed IRS Form W-9 before disbursement.</p>
-                        <ul>
-                            <li>Collected annually per calendar year</li>
-                            <li>Required for 1099-NEC accounting</li>
-                            <li>Direct deposit / ACH routing info</li>
-                        </ul>
+                <header class="page-header">
+                    <h1 class="brand-title">Production Network</h1>
+                    <div class="brand-subtitle">Specialized Cinematography &amp; Technical Crew Directory</div>
+                </header>
+
+                <div class="stats-ribbon">
+                    <div class="stat-card">
+                        <div class="stat-number">150<span>+</span></div>
+                        <div class="stat-label">Vetted Crew Specialists</div>
                     </div>
-
-                    <div class="compliance-card">
-                        <h3>2. Certificate of Insurance (COI)</h3>
-                        <p>Key operators bringing specialized camera, lighting, grip, or drone packages must name the production entity.</p>
-                        <ul>
-                            <li><strong>Certificate Holder:</strong> Northzero Productions LLC</li>
-                            <li><strong>Address:</strong> Ossining, NY 10562</li>
-                            <li>General liability &amp; inland marine gear coverage</li>
-                        </ul>
+                    <div class="stat-card">
+                        <div class="stat-number">4K<span>/</span>8K</div>
+                        <div class="stat-label">Cinema Rig Standards</div>
                     </div>
-
-                    <div class="compliance-card">
-                        <h3>3. ICA &amp; Location NDA</h3>
-                        <p>Strict non-disclosure protocols apply to all private residential estates and municipal projects.</p>
-                        <ul>
-                            <li>Work-Made-for-Hire master agreement</li>
-                            <li>Location confidentiality &amp; embargo dates</li>
-                            <li>Uncut footage &amp; raw asset transfer covenants</li>
-                        </ul>
+                    <div class="stat-card">
+                        <div class="stat-number">24<span>hr</span></div>
+                        <div class="stat-label">Roster Dispatch Response</div>
                     </div>
                 </div>
 
-                <div class="compliance-box-action">
-                    <h4>Submit Documentation to the Production Office</h4>
-                    <p>Already confirmed for an upcoming shoot? Transmit your signed W-9, COI, and direct deposit sheet directly to our studio production desk.</p>
-                    <a href="mailto:studio@northzeroproductions.com?subject=Crew%20Onboarding%20Documents%20-%20[Your%20Name]" id="doc-submit-btn" class="commission-primary-btn">Transmit Documents to studio@ &rarr;</a>
+                <div class="intro-summary">
+                    <p><strong>Production Network Hub:</strong> Northzero Productions maintains an active registry of vetted DPs, Gaffers, Audio Engineers, Editors, and FAA Part 107 Drone Operators. Use the portal below to apply for upcoming architectural and commercial calls, access the directory, or review project onboarding protocols.</p>
+                </div>
+
+                <div class="tab-container" role="tablist">
+                    <button class="tab-btn active" id="tab-apply" role="tab" aria-selected="true" aria-controls="apply-panel" onclick="switchTab('apply-panel', this)">01 / Apply to Roster</button>
+                    <button class="tab-btn" id="tab-directory" role="tab" aria-selected="false" aria-controls="directory-panel" onclick="switchTab('directory-panel', this)">02 / Crew Directory</button>
+                    <button class="tab-btn" id="tab-compliance" role="tab" aria-selected="false" aria-controls="compliance-panel" onclick="switchTab('compliance-panel', this)">03 / Onboarding &amp; COI</button>
+                </div>
+
+                <!-- TAB 1: REGISTRATION (GATE 1) -->
+                <div id="apply-panel" class="panel active" role="tabpanel" aria-labelledby="tab-apply">
+                    <div class="section-title">
+                        <span>Crew Intake &amp; Capabilities Registration</span>
+                        <span style="font-size: 0.7rem; color: var(--text-muted); text-transform: none; letter-spacing: 1px;">Encrypted &bull; Direct Sync</span>
+                    </div>
+                    <div class="embed-wrapper">
+                        <div style="width:100%;height:100%;min-height:800px;" data-fillout-id="39AA2i7CKNus" data-fillout-embed-type="standard" data-fillout-inherit-parameters data-fillout-dynamic-resize></div>
+                        <script src="https://server.fillout.com/embed/v1/"></script>
+                    </div>
+                </div>
+
+                <!-- TAB 2: ROSTER DIRECTORY -->
+                <div id="directory-panel" class="panel" role="tabpanel" aria-labelledby="tab-directory">
+                    <div class="section-title">
+                        <span>Vetted Specialists &amp; Production Roster</span>
+                        <span style="font-size: 0.7rem; color: var(--text-muted); text-transform: none; letter-spacing: 1px;">Real-Time Availability</span>
+                    </div>
+                    <div class="embed-wrapper">
+                       <iframe src="https://brooks59819.softr.app" title="Northzero Crew Directory" loading="lazy"></iframe>
+                    </div>
+                </div>
+
+                <!-- TAB 3: GATE 2 ONBOARDING (W-9 / COI) -->
+                <div id="compliance-panel" class="panel" role="tabpanel" aria-labelledby="tab-compliance">
+                    <div class="section-title">
+                        <span>Project Engagement &amp; Legal Compliance (Gate 2)</span>
+                        <span style="font-size: 0.7rem; color: var(--text-muted); text-transform: none; letter-spacing: 1px;">Mandatory Before Call Time</span>
+                    </div>
+
+                    <div class="compliance-grid">
+                        <div class="compliance-card">
+                            <h3>1. Tax Verification (W-9)</h3>
+                            <p>All independent contractors must provide an executed IRS Form W-9 before disbursement.</p>
+                            <ul>
+                                <li>Collected annually per calendar year</li>
+                                <li>Required for 1099-NEC accounting</li>
+                                <li>Direct deposit / ACH routing info</li>
+                            </ul>
+                        </div>
+
+                        <div class="compliance-card">
+                            <h3>2. Certificate of Insurance (COI)</h3>
+                            <p>Key operators bringing specialized camera, lighting, grip, or drone packages must name the production entity.</p>
+                            <ul>
+                                <li><strong>Certificate Holder:</strong> Northzero Productions LLC</li>
+                                <li><strong>Address:</strong> Ossining, NY 10562</li>
+                                <li>General liability &amp; inland marine gear coverage</li>
+                            </ul>
+                        </div>
+
+                        <div class="compliance-card">
+                            <h3>3. ICA &amp; Location NDA</h3>
+                            <p>Strict non-disclosure protocols apply to all private residential estates and municipal projects.</p>
+                            <ul>
+                                <li>Work-Made-for-Hire master agreement</li>
+                                <li>Location confidentiality &amp; embargo dates</li>
+                                <li>Uncut footage &amp; raw asset transfer covenants</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="compliance-box-action">
+                        <h4>Submit Documentation to the Production Office</h4>
+                        <p>Already confirmed for an upcoming shoot? Transmit your signed W-9, COI, and direct deposit sheet directly to our studio production desk.</p>
+                        <a href="mailto:studio@northzeroproductions.com?subject=Crew%20Onboarding%20Documents%20-%20[Your%20Name]" id="doc-submit-btn" class="commission-primary-btn">Transmit Documents to studio@ &rarr;</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Standardized Conversion Footer Banner -->
+        <section class="commission-banner" aria-label="Initiate project brief">
+            <div class="commission-inner">
+                <div class="commission-rule" aria-hidden="true"></div>
+                <span class="commission-tag">Production Consultation</span>
+                <h2>Commission a Production Brief</h2>
+                <p>Need specialized technical crew, architectural cinema packages, or municipal compliance documentation? Discuss your production timeline directly with our principal desk.</p>
+                <div class="commission-btn-group">
+                    <a href="contact.html" class="commission-primary-btn">Discuss Your Project &rarr;</a>
+                    <a href="https://calendly.com/northzeroproductions-info/30min" class="commission-secondary-btn" target="_blank" rel="noopener noreferrer">Schedule Consultation</a>
+                </div>
+                <div class="commitment-indicator">
+                    <span style="color: var(--nz-gold);">●</span> Briefs reviewed within 24 hours · Ossining &amp; New York Desks
                 </div>
             </div>
-
-        </div>
+        </section>
     </main>
-
-    <!-- Standardized Conversion Footer Banner -->
-    <section class="commission-banner" aria-label="Initiate project brief">
-        <div class="commission-inner">
-            <div class="commission-rule" aria-hidden="true"></div>
-            <span class="commission-tag">Production Consultation</span>
-            <h2>Commission a Production Brief</h2>
-            <p>Need specialized technical crew, architectural cinema packages, or municipal compliance documentation? Discuss your production timeline directly with our principal desk.</p>
-            <div class="commission-btn-group">
-                <a href="contact.html" class="commission-primary-btn">Start Project Brief &rarr;</a>
-                <a href="https://calendly.com/northzeroproductions-info/30min" class="commission-secondary-btn" target="_blank" rel="noopener noreferrer">Schedule Consultation</a>
-            </div>
-            <div class="commitment-indicator">
-                <span style="color: var(--nz-gold);">●</span> Briefs reviewed within 24 hours · Ossining &amp; New York Desks
-            </div>
-        </div>
-    </section>
 
     <footer style="padding: 60px 5%; text-align: center; border-top: 1px solid #111; background: #000;">
         <div style="display: flex; justify-content: center; gap: 25px; flex-wrap: wrap; margin-bottom: 25px;">
@@ -655,7 +660,7 @@
     </footer>
 
     <!-- Shared Navigation Script -->
-    <script src="nav.js?v=2.1" defer></script>
+    <script src="nav.js?v=2.4" defer></script>
 
     <!-- Tab Switching Script -->
     <script>
