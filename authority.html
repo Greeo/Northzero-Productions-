@@ -88,82 +88,116 @@
 
         /* --- INTRO --- */
         .auth-intro {
-            padding: 110px 8%;
-            max-width: 1050px;
+            padding: 120px 5% 110px;
+            max-width: 1200px;
             margin: 0 auto;
+        }
+
+        .auth-intro-header {
+            max-width: 860px;
+            margin: 0 auto 70px;
             text-align: center;
         }
 
         .sub-header-title {
             display: block;
-            margin-bottom: 25px;
+            margin-bottom: 22px;
         }
 
-        .auth-intro h2 {
+        .auth-intro-header h2 {
             color: var(--nz-gold);
             text-transform: uppercase;
-            letter-spacing: 6px;
-            font-size: 0.85rem;
+            letter-spacing: 5px;
+            font-size: 0.78rem;
             margin: 0;
             font-weight: 700;
         }
 
-        .auth-intro p {
-            font-size: clamp(1.1rem, 2.2vw, 1.4rem);
+        .auth-intro-header p {
+            font-size: clamp(1.05rem, 2vw, 1.3rem);
             line-height: 1.9;
             font-weight: 300;
             color: #ccc;
-            margin-bottom: 40px;
+            margin: 0;
         }
 
-        /* Specifications Card */
+        /* Two-Column Specifications Layout */
+        .auth-specs-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+            align-items: stretch;
+        }
+
         .auth-specs-card {
-            background: #080808;
+            background: #060709;
             border: 1px solid #1a1a1a;
-            border-left: 3px solid var(--nz-gold);
-            padding: 35px 40px;
+            border-top: 2px solid var(--nz-gold);
+            padding: 42px 38px;
             text-align: left;
-            margin-top: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        .auth-specs-card.blue-accent {
+            border-top-color: var(--nz-blue);
+        }
+
+        .auth-specs-card .specs-kicker {
+            font-size: 0.65rem;
+            letter-spacing: 3.5px;
+            text-transform: uppercase;
+            color: var(--nz-gold);
+            font-weight: 700;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .auth-specs-card.blue-accent .specs-kicker {
+            color: #6ea3f7;
         }
 
         .auth-specs-card h3 {
-            font-size: 0.75rem;
-            letter-spacing: 4px;
+            font-size: 1.05rem;
+            letter-spacing: 2.5px;
             text-transform: uppercase;
             color: #fff;
-            margin-bottom: 20px;
+            margin: 0 0 26px 0;
+            padding-bottom: 18px;
+            border-bottom: 1px solid #14161c;
             font-weight: 700;
         }
 
-        .auth-specs-card .spec-sub {
-            color: var(--nz-gold);
-            font-weight: 400;
-            letter-spacing: 2px;
-            font-size: 0.68rem;
+        .auth-specs-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin: 0;
+            padding: 0;
         }
 
-        .auth-specs-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 20px;
-            color: #9aa0ad;
-            font-size: 0.85rem;
-            line-height: 1.6;
-        }
-
-        .auth-specs-grid li {
+        .auth-specs-list li {
             list-style: none;
             position: relative;
-            padding-left: 20px;
+            padding-left: 22px;
+            color: #a0a6b3;
+            font-size: 0.9rem;
+            line-height: 1.65;
+            font-weight: 300;
         }
 
-        .auth-specs-grid li::before {
+        .auth-specs-list li::before {
             content: "■";
             position: absolute;
             left: 0;
             color: var(--nz-gold);
-            font-size: 0.6rem;
-            top: 2px;
+            font-size: 0.5rem;
+            top: 4px;
+        }
+
+        .auth-specs-card.blue-accent .auth-specs-list li::before {
+            color: var(--nz-blue);
         }
 
         /* --- SERVICE GRID --- */
@@ -426,7 +460,9 @@
             .tech-cell                { padding: 60px 8%; }
             .auth-hero h1             { letter-spacing: 8px; }
             .auth-intro               { padding: 80px 6%; }
-            .auth-specs-card          { padding: 28px 22px; }
+            .auth-intro-header        { margin-bottom: 45px; }
+            .auth-specs-wrapper       { grid-template-columns: 1fr; gap: 24px; }
+            .auth-specs-card          { padding: 30px 24px; }
             .credentials-bar          { flex-direction: column; gap: 40px; padding: 70px 6%; align-items: flex-start; }
             .cred-supporting          { border-left: none; padding-left: 0; flex-direction: row; flex-wrap: wrap; gap: 25px; }
             .commission-btn-group     { width: 100%; flex-direction: column; }
@@ -489,29 +525,43 @@
         </header>
 
         <section class="auth-intro" aria-label="Visual compliance and strategy">
-            <div class="sub-header-title">
-                <h2>Films that show how products feel and how spaces work.</h2>
+            <div class="auth-intro-header">
+                <div class="sub-header-title">
+                    <h2>Films that show how products feel and how spaces work.</h2>
+                </div>
+                <p>
+                    Northzero Productions engineers high-resolution brand films, product cinematography, and architectural films for designers, makers, architects, and property owners. Illustrating visual evidence and diurnal light studies, we focus on texture, material, light, and scale so viewers can see the craft behind what you make.
+                </p>
             </div>
-            <p>
-                Northzero Productions engineers high-resolution brand films, product cinematography, and architectural films for designers, makers, architects, and property owners. Illustrating visual evidence and diurnal light studies, we focus on texture, material, light, and scale so viewers can see the craft behind what you make.
-            </p>
 
-            <div class="auth-specs-card">
-                <h3>What We Deliver <span class="spec-sub">(Evidentiary Technical Specifications)</span></h3>
-                <ul class="auth-specs-grid">
-                    <li>REC.709 Color-Managed Archival Master Profiles</li>
-                    <li>FAA Part 107 Repeatable Orthographic Flight Passes</li>
-                    <li>Diurnal Sun Angle &amp; Shadow Analysis (Morning / Noon / Dusk)</li>
-                    <li>Secretary of the Interior Standards Visual Alignment</li>
-                    <li>Comprehensive Material &amp; Fenestration Close-Up Mapping</li>
-                    <li>Hearing-Ready Boardroom Video Packages &amp; Stills</li>
-                    <li>Brand and product films for web, social, and sales use</li>
-                    <li>Close-up detail cinematography of texture, material, and finish</li>
-                    <li>Interior and exterior films of homes, commercial spaces, and built projects</li>
-                    <li>Investor and stakeholder presentation films</li>
-                    <li>Editing and post-production, alone or with a full production</li>
-                    <li>Files sized for your website, social channels, and presentations</li>
-                </ul>
+            <div class="auth-specs-wrapper">
+                <!-- Card 1: Evidentiary & Technical Documentation -->
+                <div class="auth-specs-card blue-accent">
+                    <span class="specs-kicker">01 · Archival &amp; Site Standards</span>
+                    <h3>Evidentiary Documentation</h3>
+                    <ul class="auth-specs-list">
+                        <li>REC.709 Color-Managed Archival Master Profiles</li>
+                        <li>FAA Part 107 Repeatable Orthographic Flight Passes</li>
+                        <li>Diurnal Sun Angle &amp; Shadow Analysis (Morning / Noon / Dusk)</li>
+                        <li>Secretary of the Interior Standards Visual Alignment</li>
+                        <li>Comprehensive Material &amp; Fenestration Close-Up Mapping</li>
+                        <li>Hearing-Ready Boardroom Video Packages &amp; Stills</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2: Commercial & Production Deliverables -->
+                <div class="auth-specs-card">
+                    <span class="specs-kicker">02 · Production &amp; Finishing</span>
+                    <h3>What We Deliver</h3>
+                    <ul class="auth-specs-list">
+                        <li>Brand and product films for web, social, and sales use</li>
+                        <li>Close-up detail cinematography of texture, material, and finish</li>
+                        <li>Interior and exterior films of homes, commercial spaces, and built projects</li>
+                        <li>Investor and stakeholder presentation films</li>
+                        <li>Editing and post-production, alone or with a full production</li>
+                        <li>Files sized for your website, social channels, and presentations</li>
+                    </ul>
+                </div>
             </div>
         </section>
         
