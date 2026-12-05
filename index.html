@@ -143,14 +143,6 @@
             margin-bottom: 20px;
         }
 
-        .hero-promise {
-            font-size: 0.68rem;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            color: #888;
-            font-weight: 400;
-        }
-
         .slide-1 { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.65)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1920') center/cover; }
         .slide-2 { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.65)), url('https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?q=80&w=1920') center/cover; }
         .slide-3 { background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.65)), url('https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1920') center/cover; }
@@ -278,6 +270,11 @@
         }
         .bento-item:hover .bento-card-cta {
             transform: translateX(4px);
+        }
+
+        .bento-footer-cta {
+            text-align: center;
+            margin-top: 38px;
         }
 
         /* Scoped strictly inside the showreel block */
@@ -410,24 +407,26 @@
 
         .action-btn {
           display: inline-block;
-          padding: 0.75rem 1.6rem;
-          font-size: 0.8rem;
-          letter-spacing: 0.2em;
+          padding: 0.85rem 2rem;
+          font-size: 0.75rem;
+          letter-spacing: 0.25em;
           text-transform: uppercase;
           color: #e5e5e5;
           text-decoration: none;
           background: transparent;
-          border: 1px solid rgba(255, 255, 255, 0.15);
+          border: 1px solid rgba(212, 175, 55, 0.45);
           border-radius: 2px;
           position: relative;
           overflow: hidden;
-          transition: color 0.3s ease, border-color 0.3s ease;
+          font-weight: 600;
+          transition: color 0.3s ease, border-color 0.3s ease, background 0.3s ease;
         }
         
         .action-btn:hover {
-          color: #dfa837;
-          border-color: rgba(223, 168, 55, 0.8);
-          box-shadow: 0 0 18px rgba(223, 168, 55, 0.15);
+          color: #000;
+          background: var(--nz-gold);
+          border-color: var(--nz-gold);
+          box-shadow: 0 0 18px rgba(212, 175, 55, 0.2);
         }
 
         /* --- CLIENT FEEDBACK / PROOF STRIP --- */
@@ -438,15 +437,15 @@
         .proof-quote { font-size: clamp(1.1rem, 2.5vw, 1.5rem); line-height: 1.7; color: #fff; font-weight: 300; margin: 0 0 20px; }
         .proof-attrib { font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; color: #777; margin: 0; }
 
-        /* --- LEAD MAGNET STRIP --- */
-        .lead-magnet-strip {
+        /* --- PRODUCTION METHODOLOGY STRIP (Preserves Exact Split Layout) --- */
+        .methodology-strip {
             padding: 120px 5%;
             background: #050505;
             border-top: 1px solid #111;
             border-bottom: 1px solid #111;
         }
 
-        .lm-inner {
+        .meth-inner {
             max-width: 1300px;
             margin: 0 auto;
             display: flex;
@@ -456,63 +455,45 @@
             flex-wrap: wrap;
         }
 
-        .lm-copy           { flex: 1; min-width: 280px; max-width: 560px; }
-        .lm-copy .lm-label {
+        .meth-copy           { flex: 1; min-width: 280px; max-width: 580px; }
+        .meth-copy .meth-label {
             color: var(--nz-gold); letter-spacing: 6px; text-transform: uppercase;
             font-size: 0.65rem; margin-bottom: 20px; display: block; font-weight: 600;
         }
-        .lm-copy h2 {
+        .meth-copy h2 {
             font-size: clamp(1.6rem, 4vw, 2.4rem); text-transform: uppercase;
             letter-spacing: 8px; color: #fff; margin-bottom: 20px; line-height: 1.2; font-weight: 800;
         }
-        .lm-copy p { color: #888; font-size: 0.95rem; line-height: 2; margin-bottom: 30px; font-weight: 300; }
+        .meth-copy p { color: #888; font-size: 0.95rem; line-height: 2; margin-bottom: 32px; font-weight: 300; }
 
-        .lm-form   { display: flex; flex-direction: column; gap: 12px; max-width: 480px; }
-        .lm-fields { display: flex; gap: 0; }
-
-        .lm-fields input {
-            flex: 1; background: #0a0a0a; border: 1px solid #222; border-right: none;
-            padding: 16px 18px; color: #fff; font-size: 0.85rem; font-family: inherit;
-            outline: none; transition: border-color 0.3s; min-width: 0;
+        .meth-actions {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
         }
-        .lm-fields input:focus       { border-color: var(--nz-gold); }
-        .lm-fields input::placeholder { color: #444; }
 
-        .lm-fields button {
-            background: var(--nz-gold); border: 1px solid var(--nz-gold); color: #000;
-            padding: 16px 24px; text-transform: uppercase; letter-spacing: 3px;
-            font-size: 0.68rem; font-family: inherit; font-weight: 700;
-            cursor: pointer; transition: 0.3s; white-space: nowrap; flex-shrink: 0;
-        }
-        .lm-fields button:hover    { background: #000; color: var(--nz-gold); }
-        .lm-fields button:disabled { opacity: 0.5; cursor: not-allowed; }
-
-        .lm-more    { font-size: 0.65rem; color: #555; letter-spacing: 1px; line-height: 1.8; }
-        .lm-more a  { color: #888; text-decoration: none; border-bottom: 1px solid #333; transition: color 0.3s; }
-        .lm-more a:hover { color: var(--nz-gold); }
-
-        .lm-card {
-            flex-shrink: 0; width: 280px; border: 1px solid #1a1a1a;
+        .meth-card {
+            flex-shrink: 0; width: 320px; border: 1px solid #1a1a1a;
             padding: 40px 35px; background: #0a0a0a; position: relative;
         }
-        .lm-card::before {
+        .meth-card::before {
             content: ''; position: absolute; top: 0; left: 0;
             width: 3px; height: 100%; background: var(--nz-gold);
         }
-        .lm-card .lm-card-tag {
+        .meth-card .meth-card-tag {
             font-size: 0.6rem; letter-spacing: 4px; text-transform: uppercase;
             color: var(--nz-gold); margin-bottom: 18px; display: block; font-weight: 600;
         }
-        .lm-card h3 {
+        .meth-card h3 {
             font-size: 0.95rem; letter-spacing: 2px; text-transform: uppercase;
             color: #fff; line-height: 1.4; margin-bottom: 22px; font-weight: 700;
         }
-        .lm-card ul  { list-style: none; display: flex; flex-direction: column; gap: 10px; margin: 0; padding: 0; }
-        .lm-card ul li {
-            font-size: 0.72rem; color: #777; letter-spacing: 1px;
-            padding-left: 14px; position: relative; line-height: 1.5;
+        .meth-card ul  { list-style: none; display: flex; flex-direction: column; gap: 12px; margin: 0; padding: 0; }
+        .meth-card ul li {
+            font-size: 0.74rem; color: #999; letter-spacing: 0.8px;
+            padding-left: 16px; position: relative; line-height: 1.55;
         }
-        .lm-card ul li::before { content: '—'; position: absolute; left: 0; color: var(--nz-gold); }
+        .meth-card ul li::before { content: '—'; position: absolute; left: 0; color: var(--nz-gold); }
 
         /* --- WHAT EVERY ENGAGEMENT INCLUDES STRIP --- */
         .engagements-strip {
@@ -701,16 +682,13 @@
             .bento-grid-fixed { display: flex; flex-direction: column; height: auto; }
             .bento-item       { height: 300px; }
             #regan-showreel   { height: 360px; }
-            .lead-magnet-strip { padding: 80px 5%; }
-            .lm-inner          { flex-direction: column; }
-            .lm-card           { width: 100%; }
-            .lm-fields         { flex-direction: column; }
-            .lm-fields input   { border-right: 1px solid #222; }
-            .lm-fields button  { padding: 14px; }
+            .methodology-strip { padding: 80px 5%; }
+            .meth-inner        { flex-direction: column; }
+            .meth-card         { width: 100%; }
             .eng-grid,
             .supporting-notes-row { grid-template-columns: 1fr; gap: 30px; }
-            .slide-actions, .commission-btn-group { width: 100%; flex-direction: column; }
-            .slide-actions .cta-btn, .commission-btn-group .cta-btn { width: 100%; text-align: center; }
+            .slide-actions, .commission-btn-group, .meth-actions { width: 100%; flex-direction: column; }
+            .slide-actions .cta-btn, .commission-btn-group .cta-btn, .meth-actions .cta-btn { width: 100%; text-align: center; }
         }
     </style>
 </head>
@@ -736,7 +714,7 @@
         </button>
 
         <div class="nav-links" id="nav-links-container" role="menubar">
-            <a href="index.html" role="menuitem" style="color: var(--nz-gold);">Home</a>
+            <a href="index.html" role="menuitem" style="color: var(--nz-gold);">Agency</a>
             <a href="work.html" role="menuitem">Works</a>
             <div class="dropdown">
                 <a href="all-services.html" class="dropbtn" role="menuitem">Services</a>
@@ -794,7 +772,7 @@
                 <div class="slide-content">
                     <span class="slide-kicker">Architecture, Product &amp; Documentation</span>
                     <h1>Production &amp; Documentation</h1>
-                    <p>Architectural and property films, product cinematography, live-stream production, and institutional documentation.</p>
+                    <p>Architectural and property films, product cinematography, live-stream production, and executive brand storytelling.</p>
                     <div class="slide-actions">
                         <a href="work.html" class="cta-btn primary">View Selected Work &rarr;</a>
                         <a href="contact.html" class="cta-btn secondary">Discuss Your Project</a>
@@ -893,16 +871,18 @@
                     </div>
                 </a>
 
-                <!-- 3. BRAND & EXECUTIVE NARRATIVE -->
-                <a href="screening.html?video=global-tech" class="bento-item" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=800');" aria-label="Watch Global Tech Executive Profile in Screening Room">
+                <!-- 3. FEATURED WORK: THE MODERN ESTATE -->
+                <a href="screening.html?video=modern-estate" class="bento-item" style="background-image: linear-gradient(rgba(0,0,0,0.28), rgba(0,0,0,0.88)), url('https://i.ytimg.com/vi/AVN2N2hopGk/maxresdefault.jpg');" aria-label="Watch The Modern Estate in Screening Room">
                     <div class="bento-text">
-                        <span class="bento-sub">Authority Suite · Executive &amp; Brand Narrative</span>
-                        <h3>Executive &amp; Brand Strategy</h3>
-                        <p class="bento-desc">Founder profiles, corporate anthems, and high-trust visual assets engineered for brand launches, investor decks, and stakeholder presentations.</p>
+                        <span class="bento-sub">Architectural Cinema · Hudson River Estate</span>
+                        <h3>The Modern Estate</h3>
+                        <p class="bento-desc">4K aerial mapping and diurnal interior cinematography capturing spatial flow and architectural permanence across 14 acres.</p>
                         <span class="bento-card-cta">Screen Film &rarr;</span>
                     </div>
                 </a>
-                <a href="screening.html" class="action-btn">Watch Cinema Reel</a>
+            </div>
+            <div class="bento-footer-cta">
+                <a href="screening.html" class="action-btn">Watch Cinema Reel &rarr;</a>
             </div>
         </section>
 
@@ -950,75 +930,46 @@
                     </div>
                 </div>
 
-                <!-- Compact Livestream & Preservation Notes -->
+                <!-- Compact Livestream & Executive Documentation Notes -->
                 <div class="supporting-notes-row">
                     <div class="supporting-note-item">
                         <h5>Live-Stream Production</h5>
                         <p>Live-stream production for presentations, conversations, and events, with the production approach and technical requirements scoped to each project. <a href="all-services.html#livestream" class="eng-link" style="margin-top: 6px;">Learn More &rarr;</a></p>
                     </div>
                     <div class="supporting-note-item blue">
-                        <h5>Executive &amp; Stakeholder Documentation</h5>
-                        <p>Visual documentation prepared to support your team’s brand positioning, investor communications, corporate profiles, and stakeholder presentations. <a href="authority.html" class="eng-link" style="margin-top: 6px;">Explore Authority Suite &rarr;</a></p>
+                        <h5>Executive &amp; Brand Documentation</h5>
+                        <p>Visual storytelling and profile films produced to support executive communications, brand launches, investor presentations, and architectural showcases. <a href="authority.html" class="eng-link" style="margin-top: 6px;">Explore Authority Suite &rarr;</a></p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Lead Magnet Strip -->
-        <section class="lead-magnet-strip" aria-label="Free industry resource">
-            <div class="lm-inner">
-                <div class="lm-copy">
-                    <span class="lm-label">Free Industry Resource</span>
-                    <h2>The Indie Filmmaker's Fast Track</h2>
+        <!-- Production Methodology Strip (Replaces Lead Magnet in Exact Split Layout) -->
+        <section class="methodology-strip" aria-label="Production methodology and workflow">
+            <div class="meth-inner">
+                <div class="meth-copy">
+                    <span class="meth-label">Production Methodology</span>
+                    <h2>The Northzero Production Standard</h2>
                     <p>
-                        A personal blueprint for cinematic permanence. High-stakes production,
-                        technical compliance, and visual strategy — from someone working inside
-                        the institutional frameworks that govern it.
+                        Every commission is led directly from initial creative brief through final color grade. 
+                        Combining over fifteen years of narrative film and television lighting crafted with design discipline, 
+                        we manage pre-production logistics, location lighting, and post-production finishing so your team stays focused on launch.
                     </p>
-                    <form 
-                        action="https://northzeroproductions.us13.list-manage.com/subscribe/post?u=f6a0a1b3be27e034cd8e892a9&amp;id=32b94a7cc1&amp;f_id=00d1c2e1f0" 
-                        method="post" 
-                        id="mc-embedded-subscribe-form" 
-                        name="mc-embedded-subscribe-form" 
-                        class="lm-form" 
-                        target="_blank" 
-                        novalidate 
-                        aria-label="Download the blueprint"
-                    >
-                        <div class="lm-fields">
-                            <input
-                                type="email"
-                                name="EMAIL"
-                                class="required email"
-                                id="mce-EMAIL"
-                                placeholder="Your email address"
-                                autocomplete="email"
-                                aria-label="Email address"
-                                required
-                            >
-                            <!-- Mailchimp anti-bot honeypot: do not remove -->
-                            <div aria-hidden="true" style="position: absolute; left: -5000px;">
-                                <input type="text" name="b_f6a0a1b3be27e034cd8e892a9_32b94a7cc1" tabindex="-1" value="">
-                            </div>
-                            <button type="submit" name="subscribe" id="mc-embedded-subscribe">Get the Blueprint</button>
-                        </div>
-                        
-                        <p class="lm-more">
-                            Want the full experience?
-                            <a href="fast-track.html">View the dedicated page &rarr;</a>
-                        </p>
-                    </form>
+                    <div class="meth-actions">
+                        <a href="all-services.html" class="cta-btn primary">Explore All Services &rarr;</a>
+                        <a href="contact.html" class="cta-btn secondary">Discuss Your Project</a>
+                    </div>
                 </div>
 
-                <div class="lm-card" aria-hidden="true">
-                    <span class="lm-card-tag">What's Inside</span>
-                    <h3>The Indie Filmmaker's Fast Track</h3>
+                <div class="meth-card">
+                    <span class="meth-card-tag">Three-Phase Workflow</span>
+                    <h3>From Brief to Master Delivery</h3>
                     <ul>
-                        <li>Positioning for higher-value clients</li>
-                        <li>Pricing by scope and outcome</li>
-                        <li>Building a portfolio that shows craft</li>
-                        <li>A repeatable production process</li>
-                        <li>Opening client conversations with confidence</li>
+                        <li>01 · Creative brief &amp; scope within 24 hours</li>
+                        <li>02 · Location lighting &amp; FAA Part 107 flight prep</li>
+                        <li>03 · Founder-led cinema &amp; stabilized capture</li>
+                        <li>04 · DaVinci color timing &amp; custom sound mix</li>
+                        <li>05 · 4K master &amp; multi-platform vertical cuts</li>
                     </ul>
                 </div>
             </div>
