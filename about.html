@@ -74,6 +74,7 @@
     <style>
         :root {
             --nz-accent: #d4af37;
+            --nz-gold: #d4af37;
             --nz-blue: #0047ab;
             --nav-height: 80px;
         }
@@ -168,7 +169,7 @@
             color: #6ea3f7;
             font-weight: 700;
             border-bottom: 2px solid var(--nz-blue);
-            padding-bottom: 0px;
+            padding-bottom: 4px;
             width: 100%;
         }
         .proof-title { font-size: 0.85rem; letter-spacing: 2px; text-transform: uppercase; color: #fff; font-weight: 600; }
@@ -263,14 +264,6 @@
         .cta-secondary:hover { border-color: var(--nz-accent); color: var(--nz-accent); }
         .cta-note { font-size: 0.7rem; letter-spacing: 2px; text-transform: uppercase; color: #777; }
 
-        /* FOOTER */
-        .site-footer { padding: 60px 5%; text-align: center; border-top: 1px solid #111; background: #000; }
-        .footer-links { display: flex; justify-content: center; gap: 25px; flex-wrap: wrap; margin-bottom: 25px; }
-        .footer-links a { color: #888; text-decoration: none; font-size: 0.65rem; letter-spacing: 3px; text-transform: uppercase; transition: color 0.3s; }
-        .footer-links a:hover { color: var(--nz-accent); }
-        .footer-links .dot { color: #333; }
-        .site-footer p { color: #666; letter-spacing: 4px; text-transform: uppercase; font-size: 0.65rem; margin: 0; }
-
         /* SCROLL REVEAL */
         .nz-reveal {
             opacity: 0;
@@ -321,7 +314,7 @@
                     <a href="all-services.html#livestream">Livestream Production</a>
                     <a href="authority.html">Authority Suite</a>
                     <a href="westchester.html">Westchester &amp; Hudson Valley</a>
-                    <a href="architectural.html#real-estate-packages">Estate Cinema Tiers</a>
+                    <a href="all-services.html#architectural">Estate Cinema Tiers</a>
                     <a href="production-terms.html">FAQ &amp; Terms</a>
                 </div>
             </div>
@@ -348,7 +341,7 @@
             <div class="hero-overlay" aria-hidden="true"></div>
             <div class="hero-content">
                 <h1>The Lens</h1>
-                <p>Cinematic Films, Brands, Products Integrity &amp; Visual Narrative</p>
+                <p>Cinematic Films, Brand Identity, Product Craft &amp; Visual Narrative</p>
             </div>
         </section>
 
@@ -506,15 +499,40 @@
 
     </main>
 
-    <footer class="site-footer">
-        <div class="footer-links">
-            <a href="westchester.html">Westchester &amp; Hudson Valley</a>
-            <span class="dot" aria-hidden="true">·</span>
-            <a href="production-terms.html">Production Terms &amp; FAQ</a>
-            <span class="dot" aria-hidden="true">·</span>
-            <a href="contact.html">Contact</a>
+    <footer style="padding: 60px 5%; text-align: center; border-top: 1px solid #111; background: #000;">
+        <!-- Primary Site Links -->
+        <div style="display: flex; justify-content: center; gap: 25px; flex-wrap: wrap; margin-bottom: 18px;">
+            <a href="westchester.html" style="color: #666; text-decoration: none; font-size: 0.65rem; letter-spacing: 3px; text-transform: uppercase; transition: color 0.3s;" onmouseover="this.style.color='var(--nz-gold)'" onmouseout="this.style.color='#666'">
+                Westchester &amp; Hudson Valley
+            </a>
+            <span style="color: #222;" aria-hidden="true">·</span>
+            <a href="production-terms.html" style="color: #666; text-decoration: none; font-size: 0.65rem; letter-spacing: 3px; text-transform: uppercase; transition: color 0.3s;" onmouseover="this.style.color='var(--nz-gold)'" onmouseout="this.style.color='#666'">
+                Production Terms &amp; FAQ
+            </a>
+            <span style="color: #222;" aria-hidden="true">·</span>
+            <a href="contact.html" style="color: #666; text-decoration: none; font-size: 0.65rem; letter-spacing: 3px; text-transform: uppercase; transition: color 0.3s;" onmouseover="this.style.color='var(--nz-gold)'" onmouseout="this.style.color='#666'">
+                Initiate Brief
+            </a>
         </div>
-        <p>&copy; 2026 Northzero Productions LLC | Ossining, New York</p>
+
+        <!-- Studio Channels (Opens in new tab to preserve site funnel) -->
+        <div style="display: flex; justify-content: center; gap: 22px; flex-wrap: wrap; margin-bottom: 28px;" aria-label="Official studio channels">
+            <a href="https://www.youtube.com/@NorthzeroProductions" target="_blank" rel="noopener noreferrer" style="color: #555; text-decoration: none; font-size: 0.62rem; letter-spacing: 3px; text-transform: uppercase; transition: color 0.3s;" onmouseover="this.style.color='var(--nz-gold)'" onmouseout="this.style.color='#555'">
+                YouTube
+            </a>
+            <span style="color: #222;" aria-hidden="true">·</span>
+            <a href="https://www.instagram.com/northzeroproductions" target="_blank" rel="noopener noreferrer" style="color: #555; text-decoration: none; font-size: 0.62rem; letter-spacing: 3px; text-transform: uppercase; transition: color 0.3s;" onmouseover="this.style.color='var(--nz-gold)'" onmouseout="this.style.color='#555'">
+                Instagram
+            </a>
+            <span style="color: #222;" aria-hidden="true">·</span>
+            <a href="https://www.linkedin.com/company/northzero-productions" target="_blank" rel="noopener noreferrer" style="color: #555; text-decoration: none; font-size: 0.62rem; letter-spacing: 3px; text-transform: uppercase; transition: color 0.3s;" onmouseover="this.style.color='var(--nz-gold)'" onmouseout="this.style.color='#555'">
+                LinkedIn
+            </a>
+        </div>
+
+        <p style="color: #333; letter-spacing: 4px; text-transform: uppercase; font-size: 0.65rem; margin: 0;">
+            &copy; 2026 Northzero Productions LLC | Ossining &amp; New York
+        </p>
     </footer>
 
     <script src="nav.js?v=2.4" defer></script>
