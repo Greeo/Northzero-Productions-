@@ -5,12 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Indie Filmmaker's Fast Track | Free Blueprint · Northzero Productions</title>
 
-    <meta name="description" content="A free production blueprint from Omar A. Greene of Northzero Productions — navigating HPC compliance, institutional-grade deliverables, and visual strategy for independent filmmakers in New York.">
+    <meta name="description" content="A free production blueprint from Omar A. Greene of Northzero Productions — winning better commercial, product, and architectural film clients without festivals, cold outreach, or burnout.">
+    <link rel="canonical" href="https://northzeroproductions.com/fast-track.html">
 
     <meta property="og:type"         content="website">
     <meta property="og:url"          content="https://northzeroproductions.com/fast-track.html">
     <meta property="og:title"        content="The Indie Filmmaker's Fast Track | Free Blueprint · Northzero Productions">
-    <meta property="og:description"  content="Free production blueprint — HPC compliance, institutional deliverables, and visual strategy for independent filmmakers in New York.">
+    <meta property="og:description"  content="Free production blueprint — winning better commercial, product, and architectural film clients without festivals, cold outreach, or burnout.">
     <meta property="og:image"        content="https://northzeroproductions.com/og-image.jpg">
     <meta property="og:image:width"  content="1200">
     <meta property="og:image:height" content="630">
@@ -18,7 +19,7 @@
 
     <meta name="twitter:card"        content="summary_large_image">
     <meta name="twitter:title"       content="The Indie Filmmaker's Fast Track | Free Blueprint">
-    <meta name="twitter:description" content="Free production blueprint from Northzero Productions — HPC compliance and visual strategy for indie filmmakers.">
+    <meta name="twitter:description" content="Free production blueprint from Northzero Productions — commercial client positioning and visual strategy for independent filmmakers.">
     <meta name="twitter:image"       content="https://northzeroproductions.com/og-image.jpg">
 
     <script type="application/ld+json">
@@ -26,12 +27,12 @@
       "@context": "https://schema.org",
       "@type": "DigitalDocument",
       "name": "The Indie Filmmaker's Fast Track",
-      "description": "A practical blueprint for independent filmmakers covering HPC compliance, institutional-grade production deliverables, and visual strategy for high-value client engagements.",
+      "description": "A practical blueprint for independent filmmakers covering commercial client positioning, studio-grade production deliverables, and visual strategy for high-value engagements.",
       "author": {
         "@type": "Person",
         "name": "Omar A. Greene"
       },
-      "publisher": { "@id": "https://northzeroproductions.com/#business" },
+      "publisher": { "@id": "https://northzeroproductions.com" },
       "inLanguage": "en",
       "offers": {
         "@type": "Offer",
@@ -41,7 +42,7 @@
     }
     </script>
 
-    <link rel="stylesheet" href="style.css?v=2.2">
+    <link rel="stylesheet" href="style.css?v=5.2">
 
     <style>
         :root {
@@ -50,8 +51,18 @@
             --nav-height: 80px;
         }
 
+        html, body {
+            background-color: #000 !important;
+            color: #fff;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
         .ft-hero {
             min-height: 100vh;
+            padding-top: var(--nav-height);
             display: grid;
             grid-template-columns: 1fr 1fr;
             align-items: stretch;
@@ -66,22 +77,23 @@
 
         .ft-copy .label {
             color: var(--nz-gold); letter-spacing: 6px; text-transform: uppercase;
-            font-size: 0.65rem; margin-bottom: 25px; display: block;
+            font-size: 0.65rem; margin-bottom: 25px; display: block; font-weight: 700;
         }
 
         .ft-copy h1 {
             font-size: clamp(2rem, 5vw, 3.5rem); text-transform: uppercase;
-            letter-spacing: 8px; line-height: 1.1; color: #fff; margin-bottom: 30px;
+            letter-spacing: 8px; line-height: 1.15; color: #fff; margin: 0 0 30px;
+            font-weight: 900;
         }
 
         .ft-copy h1 span { color: var(--nz-gold); }
 
         .ft-copy .intro {
             font-size: 1.05rem; color: #888; line-height: 2;
-            margin-bottom: 40px; max-width: 480px;
+            margin-bottom: 40px; max-width: 500px; font-weight: 300;
         }
 
-        .ft-contents { list-style: none; margin-bottom: 50px; }
+        .ft-contents { list-style: none; padding: 0; margin: 0 0 20px; }
 
         .ft-contents li {
             display: flex; align-items: flex-start; gap: 15px;
@@ -100,23 +112,23 @@
 
         .ft-form-inner h2 {
             font-size: 1rem; text-transform: uppercase;
-            letter-spacing: 5px; color: #fff; margin-bottom: 8px;
+            letter-spacing: 5px; color: #fff; margin: 0 0 8px;
         }
 
         .ft-form-inner .sub {
             font-size: 0.7rem; color: #555; letter-spacing: 2px;
-            text-transform: uppercase; margin-bottom: 35px;
+            text-transform: uppercase; margin: 0 0 35px;
         }
 
         .ft-form { display: flex; flex-direction: column; gap: 18px; }
         .ft-form .form-group { display: flex; flex-direction: column; gap: 7px; }
 
-        .ft-form label { color: #555; text-transform: uppercase; letter-spacing: 2px; font-size: 0.6rem; }
+        .ft-form label { color: #666; text-transform: uppercase; letter-spacing: 2px; font-size: 0.6rem; font-weight: 700; }
 
         .ft-form input {
             background: #111; border: 1px solid #222; padding: 14px 16px;
             color: #fff; font-size: 0.95rem; font-family: inherit;
-            outline: none; transition: border-color 0.3s; width: 100%;
+            outline: none; transition: border-color 0.3s; width: 100%; box-sizing: border-box;
         }
 
         .ft-form input:focus { border-color: var(--nz-gold); }
@@ -125,7 +137,7 @@
             margin-top: 8px; background: transparent;
             border: 1px solid var(--nz-gold); color: var(--nz-gold);
             padding: 18px; text-transform: uppercase; letter-spacing: 5px;
-            font-size: 0.75rem; font-family: inherit; cursor: pointer;
+            font-size: 0.75rem; font-family: inherit; font-weight: 700; cursor: pointer;
             transition: 0.4s; width: 100%;
         }
 
@@ -138,7 +150,7 @@
         }
 
         .ft-privacy {
-            margin-top: 20px; font-size: 0.6rem; color: #333;
+            margin-top: 20px; font-size: 0.6rem; color: #444;
             letter-spacing: 1px; text-align: center; line-height: 1.8;
         }
 
@@ -149,8 +161,8 @@
             gap: 80px; flex-wrap: wrap; text-align: center;
         }
 
-        .proof-item .value { display: block; font-size: 2rem; letter-spacing: 4px; color: #fff; margin-bottom: 6px; }
-        .proof-item .descriptor { font-size: 0.6rem; text-transform: uppercase; letter-spacing: 4px; color: var(--nz-gold); }
+        .proof-item .value { display: block; font-size: 2rem; letter-spacing: 4px; color: #fff; margin-bottom: 6px; font-weight: 800; }
+        .proof-item .descriptor { font-size: 0.6rem; text-transform: uppercase; letter-spacing: 4px; color: var(--nz-gold); margin: 0; }
 
         /* Author strip */
         .author-strip { background: #050505; border-top: 1px solid #111; }
@@ -164,18 +176,69 @@
 
         .author-inner h3 {
             font-size: 0.7rem; text-transform: uppercase; letter-spacing: 5px;
-            color: var(--nz-gold); margin-bottom: 20px;
+            color: var(--nz-gold); margin: 0 0 20px;
         }
 
-        .author-inner p { color: #777; font-size: 1rem; line-height: 2; margin-bottom: 16px; }
+        .author-inner p { color: #888; font-size: 1rem; line-height: 2; margin: 0 0 16px; font-weight: 300; }
         .author-inner p:last-of-type { margin-bottom: 0; }
 
         .credential-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 25px; }
 
         .credential-tag {
-            display: inline-block; border: 1px solid #1a1a1a;
+            display: inline-block; border: 1px solid #1a1a1a; background: #080808;
             padding: 10px 18px; font-size: 0.6rem;
-            letter-spacing: 3px; text-transform: uppercase; color: var(--nz-blue);
+            letter-spacing: 3px; text-transform: uppercase; color: #6ea3f7;
+        }
+
+        /* CTA section */
+        .cta-section {
+            padding: 100px 5%;
+            text-align: center;
+            background: #000;
+            border-top: 1px solid #111;
+        }
+        .cta-section p {
+            color: var(--nz-gold);
+            font-size: 0.68rem;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            margin: 0 0 14px;
+            font-weight: 700;
+        }
+        .cta-section h2 {
+            font-size: clamp(1.6rem, 4vw, 2.4rem);
+            text-transform: uppercase;
+            letter-spacing: 6px;
+            margin: 0 0 32px;
+        }
+        .btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        .cta-btn {
+            display: inline-block;
+            padding: 16px 32px;
+            border: 1px solid var(--nz-gold);
+            background: var(--nz-gold);
+            color: #000;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            transition: 0.3s ease;
+        }
+        .cta-btn:hover { background: transparent; color: var(--nz-gold); }
+        .cta-btn.booking, .cta-btn.secondary {
+            background: transparent;
+            border-color: #2b303c;
+            color: #ccc;
+        }
+        .cta-btn.booking:hover, .cta-btn.secondary:hover {
+            border-color: var(--nz-gold);
+            color: #fff;
         }
 
         /* Mobile */
@@ -186,6 +249,8 @@
             .ft-form-inner { max-width: 100%; }
             .proof-strip   { gap: 40px; }
             .author-inner  { padding: 80px 6%; gap: 40px; }
+            .btn-group     { flex-direction: column; }
+            .cta-btn       { width: 100%; box-sizing: border-box; }
         }
     </style>
 </head>
@@ -211,24 +276,26 @@
         </button>
 
         <div class="nav-links" id="nav-links-container" role="menubar">
-            <a href="index.html" role="menuitem">Agency</a>
+            <a href="index.html" role="menuitem">Home</a>
             <a href="work.html" role="menuitem">Works</a>
             <div class="dropdown">
                 <a href="all-services.html" class="dropbtn" role="menuitem">Services</a>
                 <div class="dropdown-content">
+                    <a href="all-services.html#brand-commercial">Brand &amp; Commercial Video</a>
+                    <a href="all-services.html#tactile">Product Cinematography</a>
+                    <a href="all-services.html#architectural">Architectural Cinema</a>
+                    <a href="all-services.html#post-production">Editing &amp; Post-Production</a>
+                    <a href="all-services.html#livestream">Livestream Production</a>
                     <a href="authority.html">Authority Suite</a>
-                    <a href="architectural.html">Architectural Cinema</a>
-                    <a href="tactile.html">Tactile Narratives</a>
                     <a href="westchester.html">Westchester &amp; Hudson Valley</a>
-                    <a href="architectural.html#real-estate-packages">Estate Cinema Tiers</a>
-                    <!-- Add this link -->
+                    <a href="all-services.html#architectural">Estate Cinema Tiers</a>
                     <a href="production-terms.html">FAQ &amp; Terms</a>
                 </div>
             </div>
             <a href="about.html" role="menuitem">Lens</a>
             <a href="crewlist.html" role="menuitem">Network</a>
             <a href="journal.html" role="menuitem">Journal</a>
-            <a href="contact.html" role="menuitem" style="border: 1px solid var(--nz-gold); padding: 10px 20px; color: var(--nz-gold) !important;">Start Project</a>
+            <a href="contact.html" role="menuitem" style="border: 1px solid var(--nz-gold); padding: 10px 20px; color: var(--nz-gold) !important;">Discuss Your Project</a>
         </div>
     </nav>
 
@@ -238,16 +305,16 @@
                 <span class="label">Free Industry Resource</span>
                 <h1>The Indie Filmmaker's <span>Fast Track</span></h1>
                 <p class="intro">
-                    A personal blueprint for cinematic permanence — navigating high-stakes
-                    production, technical compliance, and visual strategy from someone working
-                    inside the institutional frameworks that govern it.
+                    A practical production blueprint for winning better commercial, product, and
+                    architectural film clients — without relying on festival circuits, endless cold
+                    outreach, or creative burnout.
                 </p>
                 <ul class="ft-contents" aria-label="What's inside">
-                    <li>Navigating HPC and landmark compliance on production</li>
-                    <li>Building authority through visual documentation</li>
-                    <li>Technical standards for institutional-grade deliverables</li>
-                    <li>Visual strategy for preservation and development clients</li>
-                    <li>How to position a production company for high-value engagements</li>
+                    <li>How to position your production company for high-value commercial clients</li>
+                    <li>Building authority through architectural, product, and brand cinema</li>
+                    <li>Technical standards for studio-grade 4K/6K deliverables</li>
+                    <li>Structuring client discovery, scoping, and milestone agreements</li>
+                    <li>Turning narrative film craft into repeatable regional demand</li>
                 </ul>
             </div>
 
@@ -263,7 +330,7 @@
                         </div>
                         <div class="form-group">
                             <label for="ft-email">Email Address</label>
-                            <input type="email" id="ft-email" name="email" placeholder="name@agency.com" autocomplete="email" required>
+                            <input type="email" id="ft-email" name="email" placeholder="name@studio.com" autocomplete="email" required>
                         </div>
                         <button type="submit" class="ft-submit" id="ft-submit">Send Me the Blueprint</button>
                         <p id="ft-status" role="status" aria-live="polite"></p>
@@ -279,20 +346,20 @@
 
         <div class="proof-strip" aria-label="Credentials">
             <div class="proof-item">
-                <span class="value">HPC</span>
-                <p class="descriptor">Ossining Historic Preservation Commission</p>
+                <span class="value">15+</span>
+                <p class="descriptor">Years in Film &amp; Television</p>
             </div>
             <div class="proof-item">
-                <span class="value">10+</span>
-                <p class="descriptor">Years Integrated Design &amp; Film</p>
+                <span class="value">107</span>
+                <p class="descriptor">FAA Certified Aerial Operations</p>
             </div>
             <div class="proof-item">
                 <span class="value">NY</span>
-                <p class="descriptor">Tri-State Area Operations</p>
+                <p class="descriptor">Westchester, Hudson Valley &amp; NYC</p>
             </div>
             <div class="proof-item">
-                <span class="value">HABS</span>
-                <p class="descriptor">HAER Documentation Standard</p>
+                <span class="value">4K/6K</span>
+                <p class="descriptor">Cinema Mastering Standards</p>
             </div>
         </div>
 
@@ -301,22 +368,22 @@
                 <div class="author-text">
                     <h3>About the Author</h3>
                     <p>
-                        Omar A. Greene is the founder of Northzero Productions and an alternate member
-                        of the Village of Ossining Historic Preservation Commission. A Parsons the New
-                        School for Design alumnus, Omar brings over ten years of integrated design and
-                        film production experience to every engagement — spanning front-end development,
-                        brand identity, motion graphics, lighting design, sound, DIT, and cinematography.
+                        Omar A. Greene is the founder of Northzero Productions and a Parsons School of
+                        Design alumnus. With more than fifteen years of experience in narrative film and
+                        television production, Omar leads every project across cinematography, lighting design,
+                        sound, post-production, and visual brand systems.
                     </p>
                     <p>
-                        His background is rare: a filmmaker equally at home writing production code,
-                        directing a luxury estate shoot, or presenting visual documentation before a
-                        municipal review board. That breadth is the foundation of the Fast Track framework.
+                        His approach pairs studio lighting discipline with a designer's eye for composition
+                        and digital presentation—helping independent filmmakers and production teams build
+                        sustainable, high-trust client relationships. That system is the foundation of the
+                        Fast Track framework.
                     </p>
                     <div class="credential-tags">
-                        <span class="credential-tag">Parsons — New School for Design</span>
-                        <span class="credential-tag">Ossining HPC — Alternate Member</span>
-                        <span class="credential-tag">10+ Years Experience</span>
-                        <span class="credential-tag">New York City</span>
+                        <span class="credential-tag">Parsons — School of Design</span>
+                        <span class="credential-tag">15+ Years Film &amp; TV</span>
+                        <span class="credential-tag">FAA Part 107 Pilot</span>
+                        <span class="credential-tag">Ossining &amp; New York</span>
                     </div>
                 </div>
             </div>
@@ -326,7 +393,7 @@
             <p>Interested in working together?</p>
             <h2>Let's Discuss the Brief</h2>
             <div class="btn-group">
-                <a href="contact.html" class="cta-btn">Start Project</a>
+                <a href="contact.html" class="cta-btn">Discuss Your Project</a>
                 <a href="https://calendly.com/northzeroproductions-info/30min" class="cta-btn booking" target="_blank" rel="noopener noreferrer" aria-label="Schedule a consultation — opens in new tab">Schedule a Consultation</a>
                 <a href="work.html" class="cta-btn secondary">View Works</a>
             </div>
@@ -334,7 +401,8 @@
     </main>
 
     <footer style="padding: 60px 5%; text-align: center; border-top: 1px solid #111; background: #000;">
-        <div style="display: flex; justify-content: center; gap: 25px; flex-wrap: wrap; margin-bottom: 25px;">
+        <!-- Primary Site Links -->
+        <div style="display: flex; justify-content: center; gap: 25px; flex-wrap: wrap; margin-bottom: 18px;">
             <a href="westchester.html" style="color: #666; text-decoration: none; font-size: 0.65rem; letter-spacing: 3px; text-transform: uppercase; transition: color 0.3s;" onmouseover="this.style.color='var(--nz-gold)'" onmouseout="this.style.color='#666'">
                 Westchester &amp; Hudson Valley
             </a>
@@ -347,15 +415,31 @@
                 Initiate Brief
             </a>
         </div>
+
+        <!-- Studio Channels (Opens in new tab to preserve site funnel) -->
+        <div style="display: flex; justify-content: center; gap: 22px; flex-wrap: wrap; margin-bottom: 28px;" aria-label="Official studio channels">
+            <a href="https://www.youtube.com/@NorthzeroProductions" target="_blank" rel="noopener noreferrer" style="color: #555; text-decoration: none; font-size: 0.62rem; letter-spacing: 3px; text-transform: uppercase; transition: color 0.3s;" onmouseover="this.style.color='var(--nz-gold)'" onmouseout="this.style.color='#555'">
+                YouTube
+            </a>
+            <span style="color: #222;" aria-hidden="true">·</span>
+            <a href="https://www.instagram.com/northzeroproductions" target="_blank" rel="noopener noreferrer" style="color: #555; text-decoration: none; font-size: 0.62rem; letter-spacing: 3px; text-transform: uppercase; transition: color 0.3s;" onmouseover="this.style.color='var(--nz-gold)'" onmouseout="this.style.color='#555'">
+                Instagram
+            </a>
+            <span style="color: #222;" aria-hidden="true">·</span>
+            <a href="https://www.linkedin.com/company/northzero-productions" target="_blank" rel="noopener noreferrer" style="color: #555; text-decoration: none; font-size: 0.62rem; letter-spacing: 3px; text-transform: uppercase; transition: color 0.3s;" onmouseover="this.style.color='var(--nz-gold)'" onmouseout="this.style.color='#555'">
+                LinkedIn
+            </a>
+        </div>
+
         <p style="color: #333; letter-spacing: 4px; text-transform: uppercase; font-size: 0.65rem; margin: 0;">
             &copy; 2026 Northzero Productions LLC | Ossining &amp; New York
         </p>
     </footer>
 
-    <script src="nav.js?v=2.1"></script>
+    <script src="nav.js?v=2.4" defer></script>
     <script>
         // TODO: Replace with your Mailchimp /post-json endpoint
-        const MC_ENDPOINT = 'YOUR_MAILCHIMP_ENDPOINT_HERE';
+        const MC_ENDPOINT = 'https://northzeroproductions.us17.list-manage.com/subscribe/post-json?u=7e782b1d4c7a4d43dde354df1&amp;id=356837d0cf&amp;f_id=00adebe3f0" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank';
 
         const form   = document.getElementById('ft-form');
         const status = document.getElementById('ft-status');
