@@ -3,421 +3,219 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Northzero Productions LLC White-Label Agency Partner Portal — turnkey commercial, brand, and documentary cinema production for PR, branding, and digital agencies across Westchester, Hudson Valley, and NYC." />
-  <title>Agency Partners | Northzero Productions LLC</title>
+  <title>Agency Partners | Northzero Productions LLC · White-Label Cinema Unit</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <meta name="description" content="Northzero Productions LLC White-Label Agency Partner Portal — turnkey commercial, brand, product, and architectural cinema production for PR, branding, and digital agencies across Westchester, the Hudson Valley, and NYC." />
+  <link rel="canonical" href="https://northzeroproductions.com/partners.html" />
+  <link rel="preload" as="image" href="regan-estates.jpg" />
+  <link rel="stylesheet" href="style.css?v=5.2" />
 
   <style>
     :root {
+      --bg-black: #000000;
+      --bg-soft: #050505;
       --nz-gold: #d4af37;
       --nz-gold-light: #f0cf65;
-      --nz-gold-dim: rgba(212, 175, 55, 0.15);
-      --nz-black: #000000;
-      --nz-obsidian: #06080d;
-      --nz-navy: #0b1120;
-      --nz-card: #0f172a;
-      --nz-card-hover: #152038;
-      --nz-blue: #1d4ed8;
-      --nz-white: #f8fafc;
-      --nz-muted: #94a3b8;
-      --nz-border: rgba(212, 175, 55, 0.28);
-      --nz-border-subtle: rgba(255, 255, 255, 0.08);
+      --nz-gold-dim: rgba(212, 175, 55, 0.14);
+      --nz-blue: #0047ab;
+      --nz-white: #ffffff;
+      --font-main: 'Helvetica Neue', Helvetica, Arial, sans-serif;
     }
 
-    * {
-      box-sizing: border-box;
+    html, body {
+      background-color: var(--bg-black) !important;
       margin: 0;
       padding: 0;
-    }
-
-    html {
+      box-sizing: border-box;
+      overflow-x: hidden;
+      color: var(--nz-white);
+      font-family: var(--font-main);
       scroll-behavior: smooth;
     }
 
-    body {
-      background-color: var(--nz-black);
-      color: var(--nz-white);
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
+    .partner-portal *,
+    .partner-portal *::before,
+    .partner-portal *::after {
+      box-sizing: border-box;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    /* =========================================================
-       NORTHZERO GLOBAL NAVIGATION (.nz-nav)
-       ========================================================= */
-    .nz-nav {
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 18px 5%;
-      background: rgba(0, 0, 0, 0.94);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid #141414;
-    }
-
-    .logo-link {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      text-decoration: none;
-    }
-
-    .compass-box {
-      position: relative;
-      width: 34px;
-      height: 34px;
-      border: 1.5px solid var(--nz-gold);
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: radial-gradient(circle, rgba(29, 78, 216, 0.25) 0%, #000 75%);
-    }
-
-    .compass-box::after {
-      content: "";
-      width: 4px;
-      height: 4px;
-      border-radius: 50%;
-      background: var(--nz-white);
-      z-index: 2;
-    }
-
-    .needle {
-      position: absolute;
-      width: 2px;
-      height: 22px;
-      background: linear-gradient(to bottom, var(--nz-gold) 50%, var(--nz-blue) 50%);
-      transform-origin: center;
-      animation: compassSettle 3.5s ease-in-out infinite alternate;
-    }
-
-    @keyframes compassSettle {
-      0% { transform: rotate(-10deg); }
-      50% { transform: rotate(6deg); }
-      100% { transform: rotate(0deg); }
-    }
-
-    .logo-text {
-      display: flex;
-      flex-direction: column;
-      line-height: 1.1;
-    }
-
-    .main-title {
-      font-family: 'Cinzel', serif;
-      font-size: 1.15rem;
-      font-weight: 700;
-      letter-spacing: 4px;
-      color: var(--nz-white);
-    }
-
-    .sub-title {
-      font-size: 0.56rem;
-      letter-spacing: 5px;
-      color: var(--nz-gold);
-      margin-top: 2px;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 26px;
-    }
-
-    .nav-links > a,
-    .dropbtn {
-      font-size: 0.72rem;
-      font-weight: 500;
-      letter-spacing: 2.5px;
-      text-transform: uppercase;
-      color: #cccccc;
-      transition: color 0.3s ease;
-    }
-
-    .nav-links > a:hover,
-    .dropbtn:hover {
-      color: var(--nz-gold);
-    }
-
-    /* Dropdown */
-    .dropdown {
-      position: relative;
-      display: inline-block;
-    }
-
-    .dropdown-content {
-      display: none;
-      position: absolute;
-      top: 100%;
-      left: 0;
-      min-width: 255px;
-      padding-top: 14px;
-      z-index: 1100;
-    }
-
-    .dropdown-content::before {
-      content: "";
-      position: absolute;
-      top: 14px;
-      inset-inline: 0;
-      bottom: 0;
-      background: #07090f;
-      border: 1px solid #1e2433;
-      z-index: -1;
-    }
-
-    .dropdown-content a {
-      display: block;
-      padding: 11px 18px;
-      font-size: 0.68rem;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: #bdbdbd;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.04);
-      transition: all 0.25s ease;
-    }
-
-    .dropdown-content a:last-child {
-      border-bottom: none;
-    }
-
-    .dropdown-content a:hover {
-      background: rgba(212, 175, 55, 0.08);
-      color: var(--nz-gold);
-      padding-left: 22px;
-    }
-
-    .dropdown:hover .dropdown-content {
-      display: block;
-    }
-
-    /* Hamburger */
-    .hamburger {
-      display: none;
-      flex-direction: column;
-      justify-content: space-between;
-      width: 26px;
-      height: 18px;
-      background: transparent;
-      border: none;
-      cursor: pointer;
-      z-index: 1200;
-    }
-
-    .hamburger span {
-      display: block;
-      width: 100%;
-      height: 2px;
-      background: var(--nz-white);
-      transition: all 0.3s ease;
-    }
-
-    @media (max-width: 980px) {
-      .hamburger {
-        display: flex;
-      }
-
-      .nav-links {
-        display: none;
-        position: fixed;
-        top: 72px;
-        left: 0;
-        right: 0;
-        background: rgba(5, 7, 12, 0.98);
-        border-bottom: 1px solid #1c1c1c;
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 28px 6%;
-        gap: 18px;
-        max-height: calc(100vh - 72px);
-        overflow-y: auto;
-      }
-
-      .nav-links.active {
-        display: flex;
-      }
-
-      .dropdown {
-        width: 100%;
-      }
-
-      .dropdown-content {
-        position: static;
-        display: block;
-        padding-top: 8px;
-        padding-left: 14px;
-        min-width: 100%;
-      }
-
-      .dropdown-content::before {
-        display: none;
-      }
-    }
-
-    /* =========================================================
-       AGENCY PARTNER PORTAL BODY (.partner-portal)
-       ========================================================= */
     .partner-portal .container {
       width: 100%;
-      max-width: 1160px;
+      max-width: 1240px;
       margin: 0 auto;
-      padding: 0 24px;
+      padding: 0 5%;
     }
 
-    /* Protected Button Styles */
+    /* =========================================================
+       PROTECTED BUTTONS (Matches index.html .cta-btn aesthetic)
+       ========================================================= */
     .partner-portal .nz-btn {
       display: inline-flex !important;
       align-items: center !important;
       justify-content: center !important;
       gap: 8px !important;
-      padding: 14px 26px !important;
-      font-family: 'Inter', sans-serif !important;
-      font-size: 0.76rem !important;
-      font-weight: 600 !important;
-      letter-spacing: 2px !important;
-      text-transform: uppercase !important;
+      padding: 16px 34px !important;
+      border: 1px solid var(--nz-gold) !important;
+      color: var(--nz-gold) !important;
+      background: transparent !important;
       text-decoration: none !important;
+      text-transform: uppercase !important;
+      letter-spacing: 3px !important;
+      font-size: 0.75rem !important;
+      font-weight: 600 !important;
+      font-family: var(--font-main) !important;
       line-height: 1.2 !important;
       cursor: pointer !important;
-      transition: all 0.25s ease !important;
-      border-radius: 2px !important;
+      transition: all 0.3s ease !important;
     }
 
-    .partner-portal .nz-btn-gold {
+    .partner-portal .nz-btn:hover {
       background: var(--nz-gold) !important;
-      color: #05070b !important;
-      border: 1px solid var(--nz-gold) !important;
+      color: #000000 !important;
+      transform: translateY(-2px);
     }
 
-    .partner-portal .nz-btn-gold:hover {
-      background: var(--nz-gold-light) !important;
-      border-color: var(--nz-gold-light) !important;
-      color: #05070b !important;
-      transform: translateY(-1px);
+    .partner-portal .nz-btn.primary {
+      background: var(--nz-gold) !important;
+      color: #000000 !important;
     }
 
-    .partner-portal .nz-btn-outline {
-      background: rgba(212, 175, 55, 0.04) !important;
-      color: var(--nz-white) !important;
-      border: 1px solid var(--nz-border) !important;
+    .partner-portal .nz-btn.primary:hover {
+      background: transparent !important;
+      color: var(--nz-gold) !important;
     }
 
-    .partner-portal .nz-btn-outline:hover {
+    .partner-portal .nz-btn.secondary {
+      border-color: #333333 !important;
+      color: #cccccc !important;
+      background: rgba(0, 0, 0, 0.7) !important;
+    }
+
+    .partner-portal .nz-btn.secondary:hover {
       border-color: var(--nz-gold) !important;
-      background: var(--nz-gold-dim) !important;
-      color: var(--nz-gold-light) !important;
-      transform: translateY(-1px);
+      color: #ffffff !important;
+      background: #000000 !important;
     }
 
     .partner-portal .nz-btn-full {
       width: 100% !important;
     }
 
-    /* Hero */
-    .partner-portal .hero {
-      padding: 84px 0 72px;
+    /* =========================================================
+       HERO SECTION
+       ========================================================= */
+    .partner-portal .partner-hero {
+      padding: 140px 0 85px;
       background:
-        radial-gradient(circle at 82% 18%, rgba(29, 78, 216, 0.16), transparent 45%),
-        radial-gradient(circle at 14% 82%, rgba(212, 175, 55, 0.11), transparent 45%),
-        linear-gradient(180deg, var(--nz-navy) 0%, var(--nz-black) 100%);
+        radial-gradient(circle at 82% 20%, rgba(0, 71, 171, 0.18), transparent 45%),
+        radial-gradient(circle at 14% 80%, rgba(212, 175, 55, 0.10), transparent 45%),
+        linear-gradient(180deg, #06080e 0%, #000000 100%);
       border-bottom: 1px solid #141414;
     }
 
     .partner-portal .eyebrow {
       display: inline-block;
-      font-size: 0.72rem;
-      font-weight: 600;
-      letter-spacing: 3.5px;
-      text-transform: uppercase;
       color: var(--nz-gold);
+      font-size: 0.68rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      font-weight: 600;
       margin-bottom: 16px;
     }
 
-    .partner-portal .hero h1 {
-      font-size: clamp(2rem, 4vw, 3.25rem);
-      font-weight: 700;
-      line-height: 1.16;
-      letter-spacing: -0.01em;
-      max-width: 820px;
-      margin-bottom: 20px;
+    .partner-portal .partner-hero h1 {
+      font-size: clamp(1.95rem, 4.6vw, 3.35rem);
+      text-transform: uppercase;
+      letter-spacing: 6px;
+      line-height: 1.2;
+      font-weight: 900;
+      max-width: 920px;
+      margin: 0 0 22px;
+      color: var(--nz-white);
     }
 
-    .partner-portal .hero h1 span {
+    .partner-portal .partner-hero h1 span {
       color: var(--nz-gold);
     }
 
     .partner-portal .hero-sub {
-      font-size: 1.05rem;
-      color: var(--nz-muted);
-      max-width: 680px;
-      margin-bottom: 34px;
+      max-width: 720px;
+      color: #b8bcc6;
+      font-size: 1rem;
+      letter-spacing: 0.8px;
+      line-height: 1.8;
+      font-weight: 300;
+      margin: 0 0 34px;
     }
 
     .partner-portal .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 14px;
-      margin-bottom: 48px;
+      gap: 16px;
+      margin-bottom: 54px;
     }
 
     .partner-portal .trust-strip {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-      padding-top: 28px;
-      border-top: 1px solid var(--nz-border-subtle);
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      padding-top: 30px;
+      border-top: 1px solid #181818;
     }
 
     .partner-portal .trust-item strong {
       display: block;
-      font-size: 0.92rem;
+      font-size: 0.78rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
       color: var(--nz-white);
-      margin-bottom: 4px;
+      margin-bottom: 6px;
     }
 
     .partner-portal .trust-item span {
-      font-size: 0.83rem;
-      color: var(--nz-muted);
-    }
-
-    /* Sections */
-    .partner-portal section {
-      padding: 76px 0;
-    }
-
-    .partner-portal .section-header {
-      max-width: 720px;
-      margin-bottom: 42px;
-    }
-
-    .partner-portal .section-header h2 {
-      font-size: clamp(1.6rem, 3vw, 2.2rem);
-      font-weight: 700;
-      margin-bottom: 12px;
-    }
-
-    .partner-portal .section-header p {
-      color: var(--nz-muted);
-      font-size: 0.98rem;
+      display: block;
+      font-size: 0.8rem;
+      color: #888888;
+      line-height: 1.65;
+      font-weight: 300;
     }
 
     /* =========================================================
-       DYNAMIC SCREENING ROOM PLAYER
+       SHARED SECTIONS
+       ========================================================= */
+    .partner-portal section {
+      padding: 95px 0;
+    }
+
+    .partner-portal .section-header {
+      max-width: 760px;
+      margin-bottom: 46px;
+    }
+
+    .partner-portal .section-header h2 {
+      font-size: clamp(1.5rem, 3.5vw, 2.25rem);
+      text-transform: uppercase;
+      letter-spacing: 5px;
+      font-weight: 800;
+      line-height: 1.25;
+      margin: 0 0 14px;
+      color: var(--nz-white);
+    }
+
+    .partner-portal .section-header p {
+      color: #8e939e;
+      font-size: 0.92rem;
+      line-height: 1.8;
+      font-weight: 300;
+      margin: 0;
+    }
+
+    /* =========================================================
+       AGENCY SCREENING ROOM (NATIVE ROOT SHOWREEL PLAYER)
+       Matches index.html #regan-showreel architecture + Cue Bar
        ========================================================= */
     .partner-portal .reel-section {
-      background: var(--nz-obsidian);
+      background: #050505;
       border-bottom: 1px solid #141414;
     }
 
@@ -434,12 +232,12 @@
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      padding: 9px 16px;
-      background: rgba(212, 175, 55, 0.08);
-      border: 1px solid var(--nz-border);
-      font-size: 0.72rem;
+      padding: 10px 18px;
+      background: rgba(212, 175, 55, 0.06);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      font-size: 0.65rem;
       font-weight: 600;
-      letter-spacing: 2px;
+      letter-spacing: 3px;
       text-transform: uppercase;
       color: var(--nz-gold);
     }
@@ -455,9 +253,9 @@
     .partner-portal .cinema-shell {
       position: relative;
       padding: 12px;
-      background: linear-gradient(180deg, #0b101d 0%, #05070c 100%);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.85);
+      background: #000000;
+      border: 1px solid #1a1a1a;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.9);
     }
 
     .partner-portal .corner-bracket {
@@ -467,7 +265,7 @@
       border-color: var(--nz-gold);
       border-style: solid;
       pointer-events: none;
-      z-index: 5;
+      z-index: 35;
     }
 
     .partner-portal .corner-bracket.tl { top: -1px; left: -1px; border-width: 2px 0 0 2px; }
@@ -475,116 +273,140 @@
     .partner-portal .corner-bracket.bl { bottom: -1px; left: -1px; border-width: 0 0 2px 2px; }
     .partner-portal .corner-bracket.br { bottom: -1px; right: -1px; border-width: 0 2px 2px 0; }
 
-    .partner-portal .video-frame {
+    .partner-portal .partner-showreel-box {
       position: relative;
       width: 100%;
       padding-bottom: 56.25%;
-      background: #020305;
+      background: #000000;
       overflow: hidden;
-      border: 1px solid var(--nz-border);
-    }
-
-    .partner-portal .video-frame iframe {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
-
-    .partner-portal .reel-poster {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      border: 0;
-      padding: 0;
-      background: #020305;
+      border: 1px solid #1a1a1a;
       cursor: pointer;
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
     }
 
-    .partner-portal .reel-poster img {
+    .partner-portal .partner-showreel-box .showreel-bumper {
       position: absolute;
       inset: 0;
       width: 100%;
       height: 100%;
       object-fit: cover;
-      filter: brightness(0.68) contrast(1.08);
-      transition: transform 0.6s ease, filter 0.4s ease;
+      display: block;
+      z-index: 10;
+      opacity: 1;
+      transition: opacity 0.7s ease-in-out;
+      pointer-events: none;
     }
 
-    .partner-portal .reel-poster:hover img {
-      transform: scale(1.03);
-      filter: brightness(0.82) contrast(1.1);
+    .partner-portal .partner-showreel-box.video-active .showreel-bumper {
+      opacity: 0 !important;
+      visibility: hidden;
     }
 
-    .partner-portal .poster-scrim {
+    .partner-portal .partner-showreel-box .showreel-video {
       position: absolute;
       inset: 0;
-      background: radial-gradient(circle at center, rgba(6, 8, 13, 0.25) 0%, rgba(2, 3, 5, 0.78) 100%);
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 5;
+      background: #000000;
+      display: block;
     }
 
-    .partner-portal .poster-center {
-      position: relative;
-      z-index: 2;
+    .partner-portal .partner-showreel-box .showreel-overlay {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0.72) 100%);
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 12px;
-      text-align: center;
-      padding: 20px;
+      justify-content: center;
+      transition: opacity 0.4s ease;
+      z-index: 20;
+      pointer-events: none;
     }
 
-    .partner-portal .play-ring {
-      width: 76px;
-      height: 76px;
+    .partner-portal .partner-showreel-box.is-playing .showreel-overlay {
+      opacity: 0;
+    }
+
+    .partner-portal .partner-showreel-box.is-playing:hover .showreel-overlay {
+      opacity: 1;
+    }
+
+    .partner-portal .partner-showreel-box .showreel-play-btn {
+      width: 78px;
+      height: 78px;
       border-radius: 50%;
-      background: rgba(6, 8, 13, 0.82);
-      border: 2px solid var(--nz-gold);
-      color: var(--nz-gold);
+      border: 1px solid var(--nz-gold);
+      background: rgba(0, 0, 0, 0.82);
       display: flex;
       align-items: center;
       justify-content: center;
-      padding-left: 4px;
-      box-shadow: 0 0 35px rgba(212, 175, 55, 0.35);
-      transition: all 0.3s ease;
+      transition: transform 0.3s ease, background 0.3s ease;
+      pointer-events: auto;
+      cursor: pointer;
     }
 
-    .partner-portal .reel-poster:hover .play-ring {
-      background: var(--nz-gold);
-      color: #05070b;
+    .partner-portal .partner-showreel-box .showreel-play-btn svg {
+      width: 24px;
+      height: 24px;
+      fill: var(--nz-gold);
+      transition: fill 0.3s ease;
+    }
+
+    .partner-portal .partner-showreel-box .showreel-play-btn #partner-play-icon {
+      margin-left: 3px;
+    }
+
+    .partner-portal .partner-showreel-box:hover .showreel-play-btn {
       transform: scale(1.08);
-      box-shadow: 0 0 50px rgba(212, 175, 55, 0.6);
+      background: var(--nz-gold);
     }
 
-    .partner-portal .play-label {
-      font-family: 'Cinzel', serif;
-      font-size: 1.05rem;
-      font-weight: 700;
+    .partner-portal .partner-showreel-box:hover .showreel-play-btn svg {
+      fill: #000000;
+    }
+
+    .partner-portal .partner-showreel-box .showreel-tag {
+      font-size: 0.65rem;
       letter-spacing: 4px;
       text-transform: uppercase;
-      color: var(--nz-white);
+      color: var(--nz-gold);
+      margin-top: 16px;
+      font-weight: 600;
     }
 
-    .partner-portal .play-meta {
-      font-size: 0.72rem;
-      letter-spacing: 2.5px;
+    .partner-portal .partner-showreel-box .showreel-sound-btn {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      z-index: 30;
+      background: rgba(0, 0, 0, 0.78);
+      border: 1px solid #333333;
+      color: var(--nz-gold);
+      padding: 8px 14px;
+      font-size: 0.65rem;
+      letter-spacing: 2px;
       text-transform: uppercase;
-      color: var(--nz-gold-light);
+      cursor: pointer;
+      font-family: inherit;
+      transition: border-color 0.3s, background 0.3s;
     }
 
+    .partner-portal .partner-showreel-box .showreel-sound-btn:hover {
+      border-color: var(--nz-gold);
+      background: #000000;
+    }
+
+    /* Quick-Jump Cue Bar Below Player */
     .partner-portal .reel-control-bar {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
       gap: 14px;
-      padding: 14px 16px 4px;
-      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      padding: 14px 12px 4px;
+      border-top: 1px solid #161616;
       margin-top: 12px;
     }
 
@@ -596,37 +418,38 @@
     }
 
     .partner-portal .chapter-heading {
-      font-size: 0.7rem;
+      font-size: 0.65rem;
       font-weight: 600;
-      letter-spacing: 2px;
+      letter-spacing: 2.5px;
       text-transform: uppercase;
-      color: var(--nz-muted);
+      color: #777777;
       margin-right: 4px;
     }
 
     .partner-portal .chapter-pill {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      color: #cbd5e1;
-      padding: 6px 12px;
+      background: #080808;
+      border: 1px solid #222222;
+      color: #bbbbbb;
+      padding: 7px 14px;
       font-family: inherit;
-      font-size: 0.72rem;
-      letter-spacing: 0.8px;
+      font-size: 0.68rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
       cursor: pointer;
-      transition: all 0.2s ease;
+      transition: all 0.25s ease;
     }
 
     .partner-portal .chapter-pill:hover,
     .partner-portal .chapter-pill.active {
       background: var(--nz-gold-dim);
       border-color: var(--nz-gold);
-      color: var(--nz-gold-light);
+      color: var(--nz-gold);
     }
 
     .partner-portal .spec-tag {
-      font-size: 0.68rem;
-      letter-spacing: 2px;
-      color: #64748b;
+      font-size: 0.62rem;
+      letter-spacing: 2.5px;
+      color: #555555;
       text-transform: uppercase;
     }
 
@@ -636,60 +459,80 @@
       justify-content: space-between;
       align-items: center;
       gap: 16px;
-      margin-top: 18px;
-      font-size: 0.86rem;
-      color: var(--nz-muted);
+      margin-top: 20px;
+      font-size: 0.82rem;
+      color: #888888;
     }
 
     .partner-portal .reel-links {
       display: flex;
       flex-wrap: wrap;
-      gap: 18px;
+      gap: 22px;
       align-items: center;
     }
 
-    /* Protocol Cards */
+    .partner-portal .reel-links a {
+      font-size: 0.68rem;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    /* =========================================================
+       WHITE-LABEL PROTOCOL CARDS
+       ========================================================= */
     .partner-portal .grid-3 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      grid-template-columns: repeat(3, 1fr);
       gap: 24px;
     }
 
     .partner-portal .card {
-      background: var(--nz-card);
-      border: 1px solid var(--nz-border-subtle);
-      padding: 30px;
-      transition: all 0.25s ease;
+      background: #080808;
+      border: 1px solid #181818;
+      padding: 36px 30px;
+      position: relative;
+      transition: all 0.3s ease;
     }
 
     .partner-portal .card:hover {
-      background: var(--nz-card-hover);
-      border-color: var(--nz-border);
-      transform: translateY(-2px);
+      border-color: var(--nz-gold);
+      transform: translateY(-3px);
     }
 
     .partner-portal .card-num {
-      font-family: 'Cinzel', serif;
-      font-size: 0.8rem;
+      font-size: 0.65rem;
       font-weight: 700;
       color: var(--nz-gold);
-      letter-spacing: 2.5px;
-      margin-bottom: 12px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      display: block;
     }
 
     .partner-portal .card h3 {
-      font-size: 1.15rem;
-      margin-bottom: 10px;
+      font-size: 0.95rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin: 0 0 14px;
+      color: var(--nz-white);
+      font-weight: 700;
     }
 
     .partner-portal .card p {
-      font-size: 0.92rem;
-      color: var(--nz-muted);
+      font-size: 0.84rem;
+      color: #888888;
+      line-height: 1.8;
+      font-weight: 300;
+      margin: 0;
     }
 
-    /* Wholesale Tiers */
+    /* =========================================================
+       WHOLESALE PRODUCTION TIERS
+       ========================================================= */
     .partner-portal .packages-section {
-      background: linear-gradient(180deg, var(--nz-black) 0%, var(--nz-obsidian) 100%);
+      background: #050505;
       border-top: 1px solid #141414;
       border-bottom: 1px solid #141414;
     }
@@ -698,97 +541,120 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      background: var(--nz-card);
-      border: 1px solid var(--nz-border-subtle);
-      padding: 32px 28px;
+      background: #0a0a0a;
+      border: 1px solid #1a1a1a;
+      padding: 38px 30px;
+      transition: all 0.3s ease;
+    }
+
+    .partner-portal .tier-card:hover {
+      border-color: rgba(212, 175, 55, 0.45);
     }
 
     .partner-portal .tier-card.featured {
       border-color: var(--nz-gold);
-      box-shadow: 0 12px 40px rgba(212, 175, 55, 0.1);
+      background: linear-gradient(180deg, #0e0d09 0%, #090909 100%);
     }
 
     .partner-portal .tier-tag {
-      font-size: 0.68rem;
+      font-size: 0.62rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 2.5px;
+      letter-spacing: 3px;
       color: var(--nz-gold);
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
 
     .partner-portal .tier-card h3 {
-      font-size: 1.25rem;
-      margin-bottom: 6px;
+      font-size: 1rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin: 0 0 8px;
+      color: var(--nz-white);
     }
 
     .partner-portal .tier-price {
-      font-size: 1.65rem;
-      font-weight: 700;
+      font-size: 1.85rem;
+      font-weight: 800;
+      letter-spacing: 1px;
       color: var(--nz-white);
-      margin: 14px 0 6px;
+      margin: 14px 0 8px;
     }
 
     .partner-portal .tier-price span {
-      font-size: 0.82rem;
+      font-size: 0.72rem;
       font-weight: 400;
-      color: var(--nz-muted);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #777777;
     }
 
     .partner-portal .tier-desc {
-      font-size: 0.88rem;
-      color: var(--nz-muted);
-      margin-bottom: 20px;
-      padding-bottom: 18px;
-      border-bottom: 1px solid var(--nz-border-subtle);
+      font-size: 0.82rem;
+      color: #888888;
+      line-height: 1.7;
+      font-weight: 300;
+      margin: 0 0 22px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #181818;
     }
 
     .partner-portal .tier-list {
       list-style: none;
-      margin-bottom: 28px;
+      margin: 0 0 30px;
+      padding: 0;
     }
 
     .partner-portal .tier-list li {
       position: relative;
-      padding-left: 20px;
-      font-size: 0.89rem;
-      color: #cbd5e1;
+      padding-left: 18px;
+      font-size: 0.8rem;
+      color: #bbbbbb;
+      line-height: 1.65;
       margin-bottom: 10px;
+      font-weight: 300;
     }
 
     .partner-portal .tier-list li::before {
-      content: "▸";
+      content: "—";
       position: absolute;
       left: 0;
       color: var(--nz-gold);
     }
 
     .partner-portal .rate-card-banner {
-      margin-top: 36px;
-      padding: 24px 28px;
-      background: rgba(212, 175, 55, 0.07);
-      border: 1px solid var(--nz-border);
+      margin-top: 38px;
+      padding: 28px 32px;
+      background: #0a0a0a;
+      border: 1px solid #1f1f1f;
+      border-left: 3px solid var(--nz-gold);
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 18px;
+      gap: 20px;
     }
 
     .partner-portal .rate-card-banner p {
-      font-size: 0.94rem;
+      font-size: 0.9rem;
       color: var(--nz-white);
+      margin: 0;
+      line-height: 1.6;
     }
 
     .partner-portal .rate-card-banner span {
       display: block;
-      font-size: 0.83rem;
-      color: var(--nz-muted);
+      font-size: 0.78rem;
+      color: #888888;
+      font-weight: 300;
+      margin-top: 4px;
     }
 
-    /* Bid Form */
+    /* =========================================================
+       WHITE-LABEL BID / INQUIRY FORM
+       ========================================================= */
     #request-bid {
-      scroll-margin-top: 95px;
+      scroll-margin-top: 100px;
     }
 
     .partner-portal .bid-grid {
@@ -798,65 +664,63 @@
       align-items: start;
     }
 
-    @media (max-width: 860px) {
-      .partner-portal .bid-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
     .partner-portal .bid-sidebar {
-      background: var(--nz-obsidian);
-      border: 1px solid var(--nz-border-subtle);
-      padding: 30px;
+      background: #080808;
+      border: 1px solid #1a1a1a;
+      border-top: 2px solid var(--nz-gold);
+      padding: 36px 30px;
     }
 
     .partner-portal .bid-sidebar h3 {
-      font-size: 1.2rem;
-      margin-bottom: 12px;
+      font-size: 1.05rem;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      margin: 0 0 14px;
+      color: var(--nz-white);
     }
 
     .partner-portal .bid-sidebar p {
-      font-size: 0.91rem;
-      color: var(--nz-muted);
-      margin-bottom: 20px;
+      font-size: 0.85rem;
+      color: #888888;
+      line-height: 1.8;
+      font-weight: 300;
+      margin: 0 0 24px;
     }
 
     .partner-portal .direct-meta {
-      border-top: 1px solid var(--nz-border-subtle);
-      padding-top: 18px;
-      font-size: 0.86rem;
-      color: var(--nz-muted);
+      border-top: 1px solid #181818;
+      padding-top: 20px;
+      font-size: 0.8rem;
+      color: #888888;
+      line-height: 1.7;
     }
 
     .partner-portal .direct-meta div {
-      margin-bottom: 8px;
+      margin-bottom: 10px;
     }
 
     .partner-portal .direct-meta strong {
       color: var(--nz-white);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-size: 0.7rem;
     }
 
     .partner-portal .bid-form {
-      background: var(--nz-card);
-      border: 1px solid var(--nz-border);
-      padding: 34px;
+      background: #080808;
+      border: 1px solid #1a1a1a;
+      padding: 38px 34px;
     }
 
     .partner-portal .form-row {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 16px;
-      margin-bottom: 16px;
-    }
-
-    @media (max-width: 580px) {
-      .partner-portal .form-row {
-        grid-template-columns: 1fr;
-      }
+      gap: 18px;
+      margin-bottom: 18px;
     }
 
     .partner-portal .form-group {
-      margin-bottom: 16px;
+      margin-bottom: 18px;
     }
 
     .partner-portal .form-row .form-group {
@@ -865,25 +729,25 @@
 
     .partner-portal label {
       display: block;
-      font-size: 0.78rem;
+      font-size: 0.65rem;
       font-weight: 600;
-      letter-spacing: 1px;
+      letter-spacing: 2.5px;
       text-transform: uppercase;
-      color: #cbd5e1;
-      margin-bottom: 7px;
+      color: #bbbbbb;
+      margin-bottom: 8px;
     }
 
     .partner-portal input,
     .partner-portal select,
     .partner-portal textarea {
       width: 100%;
-      background: #05070c;
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      padding: 11px 14px;
+      background: #000000;
+      border: 1px solid #242424;
+      padding: 13px 14px;
       color: var(--nz-white);
       font-family: inherit;
-      font-size: 0.92rem;
-      transition: all 0.25s ease;
+      font-size: 0.88rem;
+      transition: border-color 0.3s ease;
     }
 
     .partner-portal input:focus,
@@ -891,24 +755,48 @@
     .partner-portal textarea:focus {
       outline: none;
       border-color: var(--nz-gold);
-      box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.14);
     }
 
     .partner-portal textarea {
-      min-height: 110px;
+      min-height: 115px;
       resize: vertical;
     }
 
     .partner-portal .form-note {
-      font-size: 0.78rem;
-      color: var(--nz-muted);
-      margin-top: 12px;
+      font-size: 0.72rem;
+      letter-spacing: 1px;
+      color: #666666;
+      margin: 14px 0 0;
+    }
+
+    /* =========================================================
+       MOBILE RESPONSIVE
+       ========================================================= */
+    @media screen and (max-width: 900px) {
+      .partner-portal .partner-hero {
+        padding: 120px 0 65px;
+      }
+      .partner-portal .partner-hero h1 {
+        letter-spacing: 3px;
+      }
+      .partner-portal .trust-strip,
+      .partner-portal .grid-3,
+      .partner-portal .bid-grid,
+      .partner-portal .form-row {
+        grid-template-columns: 1fr;
+      }
+      .partner-portal .hero-actions {
+        flex-direction: column;
+      }
+      .partner-portal .hero-actions .nz-btn {
+        width: 100% !important;
+      }
     }
   </style>
 </head>
 <body>
 
-  <!-- NORTHZERO GLOBAL HEADER NAV -->
+  <!-- NORTHZERO GLOBAL HEADER NAV (Powered by style.css?v=5.2 & nav.js?v=2.4) -->
   <nav class="nz-nav" role="navigation" aria-label="Main navigation">
     <a href="index.html" class="logo-link" aria-label="Northzero Productions — home">
       <div class="compass-box" aria-hidden="true"><div class="needle"></div></div>
@@ -957,16 +845,16 @@
   <main class="partner-portal">
 
     <!-- HERO -->
-    <section class="hero">
+    <section class="partner-hero">
       <div class="container">
-        <div class="eyebrow">Agency Partner Portal &bull; Westchester &bull; Hudson Valley &bull; NYC</div>
+        <span class="eyebrow">Agency Partner Portal &bull; Westchester &bull; Hudson Valley &bull; NYC</span>
         <h1>Your Turnkey <span>White-Label</span> Cinema &amp; Commercial Production Unit.</h1>
         <p class="hero-sub">
           Northzero Productions embeds seamlessly beneath your agency banner—delivering network-caliber cinematography, lighting design, and post-production for your client retainers with strict NDA protection and zero channel conflict.
         </p>
         <div class="hero-actions">
-          <a href="#request-bid" class="nz-btn nz-btn-gold" onclick="selectScope('Brand Anthem / Executive Profile ($4,800)')">Scope a Client Pitch</a>
-          <a href="#request-bid" class="nz-btn nz-btn-outline" onclick="selectScope('Request Agency Rate Card & NDA Packet')">Request 2026 Agency Rate Card</a>
+          <a href="#request-bid" class="nz-btn primary" onclick="selectScope('Brand Anthem / Executive Profile ($4,800)')">Scope a Client Pitch &rarr;</a>
+          <a href="#request-bid" class="nz-btn secondary" onclick="selectScope('Request Agency Rate Card & NDA Packet')">Request 2026 Agency Rate Card</a>
         </div>
 
         <div class="trust-strip">
@@ -975,7 +863,7 @@
             <span>Mutual NDA on every engagement. We never solicit or pitch your agency's clients.</span>
           </div>
           <div class="trust-item">
-            <strong>Set-Ready Union-Caliber Crew</strong>
+            <strong>15+ Years Film &amp; TV Crew</strong>
             <span>Led by working NYC/Westchester cinematographers &amp; IATSE-experienced lighting technicians.</span>
           </div>
           <div class="trust-item">
@@ -984,24 +872,24 @@
           </div>
           <div class="trust-item">
             <strong>Zero NYC Travel Overhead</strong>
-            <span>Based in Northern Westchester—immediate deployment across Westchester, Hudson Valley &amp; NYC.</span>
+            <span>Based in Ossining, NY—immediate deployment across Westchester, Hudson Valley &amp; NYC.</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SCREENING ROOM (YOUTUBE ONLY — DYNAMIC CINEMA PLAYER) -->
+    <!-- SCREENING ROOM (USES ROOT northzero-architectural-cinema-showreel.mp4 + regan-estates.jpg) -->
     <section id="screening-room" class="reel-section">
       <div class="container">
         <div class="screening-top">
           <div class="section-header" style="margin-bottom: 0;">
-            <div class="eyebrow">Agency Screening Room &bull; 4K Master</div>
-            <h2>Commercial, Brand &amp; Documentary Reel</h2>
-            <p>Unbranded commercial cinematography, executive profiles, hospitality campaigns, and narrative brand films engineered to elevate your agency's creative output.</p>
+            <span class="eyebrow">Agency Screening Room &bull; Master Reel</span>
+            <h2>Northzero Productions Showreel</h2>
+            <p>Brand &amp; commercial cinema, product cinematography, and 4K aerial &amp; architectural films captured across Westchester, the Hudson Valley, and New York City.</p>
           </div>
           <div class="screening-badge">
             <span class="live-dot"></span>
-            <span>Private Partner Screener</span>
+            <span>Partner Screener</span>
           </div>
         </div>
 
@@ -1012,51 +900,67 @@
           <div class="corner-bracket bl"></div>
           <div class="corner-bracket br"></div>
 
-          <div class="video-frame" id="nz-reel-frame">
-            <button
-              type="button"
-              class="reel-poster"
-              id="nz-reel-trigger"
-              aria-label="Play Northzero Productions Agency Partner Reel"
-              onclick="launchPartnerReel(0)"
+          <div
+            class="partner-showreel-box"
+            id="partner-showreel"
+            role="region"
+            aria-label="Northzero Productions Showreel"
+          >
+            <!-- Bumper Image Layer (Matches index.html) -->
+            <img
+              src="regan-estates.jpg"
+              alt="Regan Estates Architectural Cinema — Northzero Productions"
+              class="showreel-bumper"
+              id="partner-bumper-img"
+              loading="eager"
+            />
+
+            <!-- Native Root Video Layer (Matches index.html) -->
+            <video
+              id="partner-reel-player"
+              class="showreel-video"
+              preload="metadata"
+              playsinline
+              muted
+              loop
             >
-              <img
-                src="https://i.ytimg.com/vi/6s24MSYLMQA/maxresdefault.jpg"
-                onerror="this.src='https://i.ytimg.com/vi/6s24MSYLMQA/hqdefault.jpg'"
-                alt="Northzero Productions Agency Partner Reel Preview"
-                loading="lazy"
-              />
-              <div class="poster-scrim"></div>
-              <div class="poster-center">
-                <div class="play-ring">
-                  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <polygon points="6 4 20 12 6 20 6 4"></polygon>
-                  </svg>
-                </div>
-                <span class="play-label">Play Agency Reel</span>
-                <span class="play-meta">Northzero Productions &bull; Cinema Unit</span>
-              </div>
+              <source src="northzero-architectural-cinema-showreel.mp4" type="video/mp4" />
+              Your browser does not support HTML5 video.
+            </video>
+
+            <!-- HUD Overlay -->
+            <div class="showreel-overlay" id="partner-reel-overlay">
+              <button type="button" class="showreel-play-btn" id="partner-toggle-btn" aria-label="Play Showreel">
+                <svg id="partner-play-icon" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                <svg id="partner-pause-icon" viewBox="0 0 24 24" style="display: none;"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+              </button>
+              <span class="showreel-tag" id="partner-reel-tag">Experience Showreel</span>
+            </div>
+
+            <!-- Sound Toggle Button -->
+            <button type="button" class="showreel-sound-btn" id="partner-sound-btn" aria-label="Toggle Mute" style="display: none;">
+              <span id="partner-sound-text">Unmute</span>
             </button>
           </div>
 
-          <!-- Quick-Jump Reel Controls Bar -->
+          <!-- Quick-Jump Showreel Cue Bar -->
           <div class="reel-control-bar">
             <div class="chapter-pills">
-              <span class="chapter-heading">Quick Cue:</span>
-              <button type="button" class="chapter-pill active" onclick="launchPartnerReel(0, this)">00:00 Full Reel</button>
-              <button type="button" class="chapter-pill" onclick="launchPartnerReel(15, this)">00:15 Commercial &amp; Brand</button>
-              <button type="button" class="chapter-pill" onclick="launchPartnerReel(35, this)">00:35 Narrative &amp; Lighting</button>
-              <button type="button" class="chapter-pill" onclick="launchPartnerReel(55, this)">00:55 Documentary &amp; Executive</button>
+              <span class="chapter-heading">Showreel Cues:</span>
+              <button type="button" class="chapter-pill active" onclick="seekPartnerShowreel(0, this)">00:00 Full Reel</button>
+              <button type="button" class="chapter-pill" onclick="seekPartnerShowreel(8, this)">00:08 Aerial &amp; Exterior</button>
+              <button type="button" class="chapter-pill" onclick="seekPartnerShowreel(18, this)">00:18 Interior &amp; Lighting</button>
+              <button type="button" class="chapter-pill" onclick="seekPartnerShowreel(28, this)">00:28 Spatial Cinema</button>
             </div>
-            <div class="spec-tag">SHOT ON CINEMA RAW &bull; 24FPS</div>
+            <div class="spec-tag">FAA PART 107 CERTIFIED &bull; 4K MASTER</div>
           </div>
         </div>
 
         <div class="reel-caption">
-          <span>Prefer browsing full portfolio cuts or need unbranded pitch screeners for a client deck?</span>
+          <span>Want to preview full narrative, commercial, or culinary campaign cuts?</span>
           <div class="reel-links">
-            <a href="https://www.youtube.com/watch?v=6s24MSYLMQA" target="_blank" rel="noopener noreferrer" style="color: var(--nz-white); text-decoration: underline;">Open in YouTube &nearr;</a>
-            <a href="#request-bid" onclick="selectScope('Request Private Unbranded Screener')" style="color: var(--nz-gold); font-weight: 600;">Request private screener &rarr;</a>
+            <a href="screening.html" style="color: var(--nz-white); text-decoration: underline;">Open Full Screening Room &rarr;</a>
+            <a href="#request-bid" onclick="selectScope('Request Private Unbranded Screener')" style="color: var(--nz-gold);">Request Unbranded Pitch Link &rarr;</a>
           </div>
         </div>
       </div>
@@ -1066,24 +970,24 @@
     <section id="protocol">
       <div class="container">
         <div class="section-header">
-          <div class="eyebrow">How We Operate</div>
+          <span class="eyebrow">How We Operate</span>
           <h2>The Northzero White-Label Standard</h2>
           <p>Designed around how PR firms, brand studios, and digital agencies actually pitch, manage, and deliver client campaigns.</p>
         </div>
 
         <div class="grid-3">
           <div class="card">
-            <div class="card-num">01 / INVISIBLE ON SET</div>
+            <span class="card-num">01 / Invisible On Set</span>
             <h3>Your Banner, Our Crew</h3>
             <p>We operate under your agency's name on call sheets, set introductions, and client communications—or step in as your named Production Partner when you want added pitch credibility.</p>
           </div>
           <div class="card">
-            <div class="card-num">02 / FAST PITCH TURNAROUND</div>
+            <span class="card-num">02 / Fast Pitch Turnaround</span>
             <h3>24-Hour Ballpark Estimates</h3>
             <p>Send us a rough creative brief, RFP scope, or mood board before your client presentation. We turn around a line-item wholesale production estimate within one business day.</p>
           </div>
           <div class="card">
-            <div class="card-num">03 / AGENCY-READY DELIVERY</div>
+            <span class="card-num">03 / Agency-Ready Delivery</span>
             <h3>Master + Social Cutdowns</h3>
             <p>Every project delivers color-graded 4K masters, clean unbranded review links, and multi-aspect paid/organic social cutdowns (16:9, 9:16, 1:1) ready for your media buyers.</p>
           </div>
@@ -1095,7 +999,7 @@
     <section id="wholesale-tiers" class="packages-section">
       <div class="container">
         <div class="section-header">
-          <div class="eyebrow">Wholesale Partner Pricing</div>
+          <span class="eyebrow">Wholesale Partner Pricing</span>
           <h2>Scalable Production Modules</h2>
           <p>Net wholesale rates reserved exclusively for vetted agency partners. Mark up cleanly inside your retainer or project SOW.</p>
         </div>
@@ -1115,7 +1019,7 @@
                 <li>7-business-day turnaround</li>
               </ul>
             </div>
-            <a href="#request-bid" class="nz-btn nz-btn-outline nz-btn-full" onclick="selectScope('Paid Social & Digital Ad Sprint ($2,400)')">Reserve Sprint Scope</a>
+            <a href="#request-bid" class="nz-btn secondary nz-btn-full" onclick="selectScope('Paid Social & Digital Ad Sprint ($2,400)')">Reserve Sprint Scope</a>
           </div>
 
           <div class="tier-card featured">
@@ -1132,7 +1036,7 @@
                 <li>2 rounds of agency + client revisions included</li>
               </ul>
             </div>
-            <a href="#request-bid" class="nz-btn nz-btn-gold nz-btn-full" onclick="selectScope('Brand Anthem / Executive Profile ($4,800)')">Scope Brand Anthem</a>
+            <a href="#request-bid" class="nz-btn primary nz-btn-full" onclick="selectScope('Brand Anthem / Executive Profile ($4,800)')">Scope Brand Anthem</a>
           </div>
 
           <div class="tier-card">
@@ -1149,7 +1053,7 @@
                 <li>Custom SOW tailored to RFP requirements</li>
               </ul>
             </div>
-            <a href="#request-bid" class="nz-btn nz-btn-outline nz-btn-full" onclick="selectScope('Commercial / CTV Campaign ($8,500+)')">Request Custom SOW</a>
+            <a href="#request-bid" class="nz-btn secondary nz-btn-full" onclick="selectScope('Commercial / CTV Campaign ($8,500+)')">Request Custom SOW</a>
           </div>
         </div>
 
@@ -1158,7 +1062,7 @@
             Need a copy of our full crew day-rates, gear package add-ons, and mutual NDA terms for your vendor roster?
             <span>Keep Northzero on file for upcoming client pitches and RFPs.</span>
           </p>
-          <a href="#request-bid" class="nz-btn nz-btn-gold" onclick="selectScope('Request Agency Rate Card & NDA Packet')">Get Rate Card &amp; NDA</a>
+          <a href="#request-bid" class="nz-btn primary" onclick="selectScope('Request Agency Rate Card & NDA Packet')">Get Rate Card &amp; NDA</a>
         </div>
       </div>
     </section>
@@ -1167,15 +1071,16 @@
     <section id="request-bid">
       <div class="container bid-grid">
         <div class="bid-sidebar">
-          <div class="eyebrow">24-Hour Turnaround</div>
+          <span class="eyebrow">24-Hour Turnaround</span>
           <h3>Scope a White-Label Project</h3>
           <p>
             Working on an active client proposal or need a dependable Westchester / Hudson Valley crew on your approved vendor list? Drop the quick specs here and we will reply within one business day.
           </p>
           <div class="direct-meta">
             <div><strong>Direct Desk:</strong> studio@northzeroproductions.com</div>
-            <div><strong>Home Base:</strong> Ossining, NY (Serving Westchester, Hudson Valley &amp; NYC)</div>
-            <div><strong>Status:</strong> SAM.gov Registered &bull; Fully Insured (COI on request)</div>
+            <div><strong>Telephone:</strong> (914) 458-3705</div>
+            <div><strong>Home Base:</strong> Ossining, NY (Westchester, Hudson Valley &amp; NYC)</div>
+            <div><strong>Credentials:</strong> FAA Part 107 Certified &bull; SAM.gov Registered &bull; COI on Request</div>
           </div>
         </div>
 
@@ -1228,7 +1133,7 @@
             <textarea id="project-brief" name="brief" placeholder="Share deliverables needed, shoot days, or pitch deadline..." required></textarea>
           </div>
 
-          <button type="submit" class="nz-btn nz-btn-gold nz-btn-full">Send White-Label Inquiry</button>
+          <button type="submit" class="nz-btn primary nz-btn-full">Send White-Label Inquiry &rarr;</button>
           <p class="form-note">All submissions are treated as strictly confidential under Northzero's Zero Channel Conflict policy.</p>
         </form>
       </div>
@@ -1277,19 +1182,11 @@
     </p>
   </footer>
 
-  <!-- Mobile Nav Toggle, Screening Room Player & Scope Pre-Selector -->
-  <script>
-    (function () {
-      const hamburger = document.getElementById('hamburger-menu');
-      const navLinks = document.getElementById('nav-links-container');
-      if (hamburger && navLinks) {
-        hamburger.addEventListener('click', function () {
-          const isOpen = navLinks.classList.toggle('active');
-          hamburger.setAttribute('aria-expanded', String(isOpen));
-        });
-      }
-    })();
+  <!-- Global Navigation Engine (Matches index.html) -->
+  <script src="nav.js?v=2.4" defer></script>
 
+  <!-- Partner Showreel & Form Controller -->
+  <script>
     function selectScope(scopeValue) {
       const dropdown = document.getElementById('project-type');
       if (dropdown) {
@@ -1297,28 +1194,102 @@
       }
     }
 
-    function launchPartnerReel(startSeconds, btnEl) {
-      const frameContainer = document.getElementById('nz-reel-frame');
-      if (!frameContainer) return;
+    document.addEventListener('DOMContentLoaded', () => {
+      const video = document.getElementById('partner-reel-player');
+      const playBtn = document.getElementById('partner-toggle-btn');
+      const playIcon = document.getElementById('partner-play-icon');
+      const pauseIcon = document.getElementById('partner-pause-icon');
+      const container = document.getElementById('partner-showreel');
+      const soundBtn = document.getElementById('partner-sound-btn');
+      const soundText = document.getElementById('partner-sound-text');
+      const tag = document.getElementById('partner-reel-tag');
 
-      if (btnEl) {
-        document.querySelectorAll('.chapter-pill').forEach(pill => pill.classList.remove('active'));
-        btnEl.classList.add('active');
+      function setPlayingUI() {
+        if (container) container.classList.add('video-active', 'is-playing');
+        if (playIcon) playIcon.style.display = 'none';
+        if (pauseIcon) pauseIcon.style.display = 'block';
+        if (tag) tag.textContent = 'Pause Showreel';
+        if (soundBtn) soundBtn.style.display = 'block';
       }
 
-      const startParam = startSeconds ? `&start=${startSeconds}` : '';
-      frameContainer.innerHTML = `
-        <iframe
-          src="https://www.youtube.com/embed/6s24MSYLMQA?si=nA386G7-G-n4itx-&autoplay=1&rel=0&modestbranding=1${startParam}"
-          title="Northzero Productions Agency Partner Reel"
-          frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allowfullscreen>
-        </iframe>
-      `;
-    }
-  </script>
+      function playReel() {
+        if (!video) return;
+        video.playsInline = true;
+        const playPromise = video.play();
+        if (playPromise !== undefined) {
+          playPromise.then(setPlayingUI).catch(() => {
+            video.muted = true;
+            video.play().then(setPlayingUI);
+          });
+        }
+      }
 
+      function pauseReel() {
+        if (!video) return;
+        video.pause();
+        if (container) container.classList.remove('is-playing');
+        if (playIcon) playIcon.style.display = 'block';
+        if (pauseIcon) pauseIcon.style.display = 'none';
+        if (tag) tag.textContent = 'Resume Showreel';
+      }
+
+      function togglePlay() {
+        if (!video) return;
+        if (video.paused) {
+          playReel();
+        } else {
+          pauseReel();
+        }
+      }
+
+      if (playBtn) {
+        playBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          togglePlay();
+        });
+      }
+
+      if (container) {
+        container.addEventListener('click', (e) => {
+          if (e.target.closest('#partner-sound-btn')) return;
+          togglePlay();
+        });
+      }
+
+      if (soundBtn && soundText && video) {
+        soundBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          video.muted = !video.muted;
+          soundText.textContent = video.muted ? 'Unmute' : 'Mute';
+        });
+      }
+
+      // Expose cue-jumping function for the buttons below the showreel
+      window.seekPartnerShowreel = function (seconds, btnEl) {
+        if (!video) return;
+
+        document.querySelectorAll('.chapter-pill').forEach((pill) => {
+          pill.classList.remove('active');
+        });
+        if (btnEl) {
+          btnEl.classList.add('active');
+        }
+
+        const jumpAndPlay = () => {
+          if (!video.duration || seconds < video.duration) {
+            video.currentTime = seconds;
+          }
+          playReel();
+        };
+
+        if (video.readyState >= 1) {
+          jumpAndPlay();
+        } else {
+          video.addEventListener('loadedmetadata', jumpAndPlay, { once: true });
+          video.load();
+        }
+      };
+    });
+  </script>
 </body>
 </html>
