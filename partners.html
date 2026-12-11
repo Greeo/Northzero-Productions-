@@ -3,12 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- Keep unlisted from search engines so retail clients only see public rates -->
-  <meta name="robots" content="noindex, nofollow" />
-  <title>Agency Partner Portal | Northzero Productions LLC</title>
-
-  <!-- Link your global site stylesheet if you use a shared CSS file across pages -->
-  <!-- <link rel="stylesheet" href="style.css" /> -->
+  <meta name="description" content="Northzero Productions LLC White-Label Agency Partner Portal — turnkey commercial, brand, and documentary cinema production for PR, branding, and digital agencies across Westchester, Hudson Valley, and NYC." />
+  <title>Agency Partners | Northzero Productions LLC</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -27,7 +23,7 @@
       --nz-blue: #1d4ed8;
       --nz-white: #f8fafc;
       --nz-muted: #94a3b8;
-      --nz-border: rgba(212, 175, 55, 0.24);
+      --nz-border: rgba(212, 175, 55, 0.28);
       --nz-border-subtle: rgba(255, 255, 255, 0.08);
     }
 
@@ -280,41 +276,53 @@
       padding: 0 24px;
     }
 
-    .partner-portal .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 13px 24px;
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      cursor: pointer;
-      transition: all 0.25s ease;
-      border: none;
+    /* Protected Button Styles */
+    .partner-portal .nz-btn {
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      gap: 8px !important;
+      padding: 14px 26px !important;
+      font-family: 'Inter', sans-serif !important;
+      font-size: 0.76rem !important;
+      font-weight: 600 !important;
+      letter-spacing: 2px !important;
+      text-transform: uppercase !important;
+      text-decoration: none !important;
+      line-height: 1.2 !important;
+      cursor: pointer !important;
+      transition: all 0.25s ease !important;
+      border-radius: 2px !important;
     }
 
-    .partner-portal .btn-gold {
-      background: var(--nz-gold);
-      color: #05070b;
+    .partner-portal .nz-btn-gold {
+      background: var(--nz-gold) !important;
+      color: #05070b !important;
+      border: 1px solid var(--nz-gold) !important;
     }
 
-    .partner-portal .btn-gold:hover {
-      background: var(--nz-gold-light);
+    .partner-portal .nz-btn-gold:hover {
+      background: var(--nz-gold-light) !important;
+      border-color: var(--nz-gold-light) !important;
+      color: #05070b !important;
       transform: translateY(-1px);
     }
 
-    .partner-portal .btn-outline {
-      background: transparent;
-      color: var(--nz-white);
-      border: 1px solid var(--nz-border);
+    .partner-portal .nz-btn-outline {
+      background: rgba(212, 175, 55, 0.04) !important;
+      color: var(--nz-white) !important;
+      border: 1px solid var(--nz-border) !important;
     }
 
-    .partner-portal .btn-outline:hover {
-      border-color: var(--nz-gold);
-      background: var(--nz-gold-dim);
-      color: var(--nz-gold-light);
+    .partner-portal .nz-btn-outline:hover {
+      border-color: var(--nz-gold) !important;
+      background: var(--nz-gold-dim) !important;
+      color: var(--nz-gold-light) !important;
+      transform: translateY(-1px);
+    }
+
+    .partner-portal .nz-btn-full {
+      width: 100% !important;
     }
 
     /* Hero */
@@ -438,6 +446,13 @@
       margin-top: 18px;
       font-size: 0.86rem;
       color: var(--nz-muted);
+    }
+
+    .partner-portal .reel-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      align-items: center;
     }
 
     /* Protocol Cards */
@@ -579,6 +594,10 @@
     }
 
     /* Bid Form */
+    #request-bid {
+      scroll-margin-top: 95px;
+    }
+
     .partner-portal .bid-grid {
       display: grid;
       grid-template-columns: 1fr 1.35fr;
@@ -696,7 +715,7 @@
 </head>
 <body>
 
-  <!-- EXACT NORTHZERO GLOBAL HEADER NAV -->
+  <!-- NORTHZERO GLOBAL HEADER NAV -->
   <nav class="nz-nav" role="navigation" aria-label="Main navigation">
     <a href="index.html" class="logo-link" aria-label="Northzero Productions — home">
       <div class="compass-box" aria-hidden="true"><div class="needle"></div></div>
@@ -720,7 +739,7 @@
       <a href="index.html" role="menuitem">Home</a>
       <a href="work.html" role="menuitem">Works</a>
       <div class="dropdown">
-        <a href="all-services.html" class="dropbtn" role="menuitem">Services</a>
+        <a href="all-services.html" class="dropbtn" role="menuitem" style="color: var(--nz-gold);">Services</a>
         <div class="dropdown-content">
           <a href="all-services.html#brand-commercial">Brand &amp; Commercial Video</a>
           <a href="all-services.html#tactile">Product Cinematography</a>
@@ -730,6 +749,7 @@
           <a href="authority.html">Authority Suite</a>
           <a href="westchester.html">Westchester &amp; Hudson Valley</a>
           <a href="architectural.html#real-estate-packages">Estate Cinema Tiers</a>
+          <a href="partners.html" style="color: var(--nz-gold);">Agency Partners</a>
           <a href="production-terms.html">FAQ &amp; Terms</a>
         </div>
       </div>
@@ -752,8 +772,8 @@
           Northzero Productions embeds seamlessly beneath your agency banner—delivering network-caliber cinematography, lighting design, and post-production for your client retainers with strict NDA protection and zero channel conflict.
         </p>
         <div class="hero-actions">
-          <a href="#request-bid" class="btn btn-gold">Scope a Client Pitch</a>
-          <a href="northzero-agency-rate-card.pdf" download class="btn btn-outline">Download 2026 Agency Rate Card (PDF)</a>
+          <a href="#request-bid" class="nz-btn nz-btn-gold" onclick="selectScope('Brand Anthem / Executive Profile')">Scope a Client Pitch</a>
+          <a href="#request-bid" class="nz-btn nz-btn-outline" onclick="selectScope('Request Agency Rate Card & NDA Packet')">Request 2026 Agency Rate Card</a>
         </div>
 
         <div class="trust-strip">
@@ -787,18 +807,22 @@
         </div>
 
         <div class="video-frame">
-          <!-- Replace YOUR_YOUTUBE_REEL_ID with your unlisted or public YouTube reel ID -->
+          <!-- Replace YOUR_11_CHAR_VIDEO_ID below with your specific YouTube reel ID (e.g. dQw4w9WgXcQ) -->
           <iframe
-            src="https://www.youtube.com/embed/YOUR_YOUTUBE_REEL_ID?rel=0&modestbranding=1"
+            src="https://www.youtube-nocookie.com/embed?listType=user_uploads&list=NorthzeroProductions&rel=0&modestbranding=1"
             title="Northzero Productions Agency Partner Reel"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen>
           </iframe>
         </div>
 
         <div class="reel-caption">
-          <span>Need vertical social cutdowns, unbranded client pitch links, or genre-specific samples?</span>
-          <a href="#request-bid" style="color: var(--nz-gold); font-weight: 600;">Request a custom private YouTube screener &rarr;</a>
+          <span>Prefer browsing full portfolio cuts or need unbranded pitch screeners?</span>
+          <div class="reel-links">
+            <a href="https://www.youtube.com/@NorthzeroProductions" target="_blank" rel="noopener noreferrer" style="color: var(--nz-white); text-decoration: underline;">Watch on YouTube &nearr;</a>
+            <a href="#request-bid" onclick="selectScope('Request Private Unbranded Screener')" style="color: var(--nz-gold); font-weight: 600;">Request private screener &rarr;</a>
+          </div>
         </div>
       </div>
     </section>
@@ -856,7 +880,7 @@
                 <li>7-business-day turnaround</li>
               </ul>
             </div>
-            <a href="#request-bid" class="btn btn-outline" style="width: 100%;">Reserve Sprint Scope</a>
+            <a href="#request-bid" class="nz-btn nz-btn-outline nz-btn-full" onclick="selectScope('Paid Social & Digital Ad Sprint ($2,400)')">Reserve Sprint Scope</a>
           </div>
 
           <div class="tier-card featured">
@@ -873,7 +897,7 @@
                 <li>2 rounds of agency + client revisions included</li>
               </ul>
             </div>
-            <a href="#request-bid" class="btn btn-gold" style="width: 100%;">Scope Brand Anthem</a>
+            <a href="#request-bid" class="nz-btn nz-btn-gold nz-btn-full" onclick="selectScope('Brand Anthem / Executive Profile ($4,800)')">Scope Brand Anthem</a>
           </div>
 
           <div class="tier-card">
@@ -890,16 +914,16 @@
                 <li>Custom SOW tailored to RFP requirements</li>
               </ul>
             </div>
-            <a href="#request-bid" class="btn btn-outline" style="width: 100%;">Request Custom SOW</a>
+            <a href="#request-bid" class="nz-btn nz-btn-outline nz-btn-full" onclick="selectScope('Commercial / CTV Campaign ($8,500+)')">Request Custom SOW</a>
           </div>
         </div>
 
         <div class="rate-card-banner">
           <p>
-            Need a copy of our full crew day-rates, gear package add-ons, and NDA terms for your vendor roster?
+            Need a copy of our full crew day-rates, gear package add-ons, and mutual NDA terms for your vendor roster?
             <span>Keep Northzero on file for upcoming client pitches and RFPs.</span>
           </p>
-          <a href="northzero-agency-rate-card.pdf" download class="btn btn-gold">Download Rate Card PDF</a>
+          <a href="#request-bid" class="nz-btn nz-btn-gold" onclick="selectScope('Request Agency Rate Card & NDA Packet')">Get Rate Card &amp; NDA</a>
         </div>
       </div>
     </section>
@@ -920,9 +944,9 @@
           </div>
         </div>
 
-        <!-- Replace YOUR_FORMSPREE_ID with your Formspree endpoint tied to studio@northzeroproductions.com -->
+        <!-- Replace YOUR_FORMSPREE_ID with your live Formspree endpoint tied to studio@northzeroproductions.com -->
         <form class="bid-form" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
-          <input type="hidden" name="_subject" value="New Agency Partner Bid Request — Northzero Productions" />
+          <input type="hidden" name="_subject" value="New Agency Partner Inquiry — Northzero Productions" />
 
           <div class="form-row">
             <div class="form-group">
@@ -950,11 +974,12 @@
             <div class="form-group">
               <label for="project-type">Production Scope</label>
               <select id="project-type" name="project_type">
-                <option value="Brand Anthem / Executive Profile">Brand Anthem / Executive Profile</option>
-                <option value="Paid Social & Digital Ad Sprint">Paid Social &amp; Digital Ad Sprint</option>
-                <option value="Commercial / CTV Campaign">Commercial / CTV Campaign</option>
+                <option value="Brand Anthem / Executive Profile ($4,800)">Brand Anthem / Executive Profile ($4,800)</option>
+                <option value="Paid Social & Digital Ad Sprint ($2,400)">Paid Social &amp; Digital Ad Sprint ($2,400)</option>
+                <option value="Commercial / CTV Campaign ($8,500+)">Commercial / CTV Campaign ($8,500+)</option>
+                <option value="Request Agency Rate Card & NDA Packet">Request Agency Rate Card &amp; NDA Packet</option>
+                <option value="Request Private Unbranded Screener">Request Private Unbranded Screener</option>
                 <option value="Event / Keynote / Documentary Coverage">Event / Keynote / Documentary Coverage</option>
-                <option value="Vendor Roster Onboarding Only">Add Northzero to Approved Vendor Roster</option>
               </select>
             </div>
             <div class="form-group">
@@ -968,7 +993,7 @@
             <textarea id="project-brief" name="brief" placeholder="Share deliverables needed, shoot days, or pitch deadline..." required></textarea>
           </div>
 
-          <button type="submit" class="btn btn-gold" style="width: 100%;">Send White-Label Inquiry</button>
+          <button type="submit" class="nz-btn nz-btn-gold nz-btn-full">Send White-Label Inquiry</button>
           <p class="form-note">All submissions are treated as strictly confidential under Northzero's Zero Channel Conflict policy.</p>
         </form>
       </div>
@@ -976,12 +1001,16 @@
 
   </main>
 
-  <!-- EXACT NORTHZERO GLOBAL FOOTER NAV -->
+  <!-- NORTHZERO GLOBAL FOOTER NAV -->
   <footer style="padding: 60px 5%; text-align: center; border-top: 1px solid #111; background: #000;">
     <!-- Primary Site Links -->
     <div style="display: flex; justify-content: center; gap: 25px; flex-wrap: wrap; margin-bottom: 18px;">
       <a href="westchester.html" style="color: #666; text-decoration: none; font-size: 0.65rem; letter-spacing: 3px; text-transform: uppercase; transition: color 0.3s;" onmouseover="this.style.color='var(--nz-gold)'" onmouseout="this.style.color='#666'">
         Westchester &amp; Hudson Valley
+      </a>
+      <span style="color: #222;" aria-hidden="true">&middot;</span>
+      <a href="partners.html" style="color: var(--nz-gold); text-decoration: none; font-size: 0.65rem; letter-spacing: 3px; text-transform: uppercase; transition: color 0.3s;">
+        Agency Partners
       </a>
       <span style="color: #222;" aria-hidden="true">&middot;</span>
       <a href="production-terms.html" style="color: #666; text-decoration: none; font-size: 0.65rem; letter-spacing: 3px; text-transform: uppercase; transition: color 0.3s;" onmouseover="this.style.color='var(--nz-gold)'" onmouseout="this.style.color='#666'">
@@ -993,7 +1022,7 @@
       </a>
     </div>
 
-    <!-- Studio Channels (Opens in new tab to preserve site funnel) -->
+    <!-- Studio Channels -->
     <div style="display: flex; justify-content: center; gap: 22px; flex-wrap: wrap; margin-bottom: 28px;" aria-label="Official studio channels">
       <a href="https://www.youtube.com/@NorthzeroProductions" target="_blank" rel="noopener noreferrer" style="color: #555; text-decoration: none; font-size: 0.62rem; letter-spacing: 3px; text-transform: uppercase; transition: color 0.3s;" onmouseover="this.style.color='var(--nz-gold)'" onmouseout="this.style.color='#555'">
         YouTube
@@ -1013,7 +1042,7 @@
     </p>
   </footer>
 
-  <!-- Mobile Hamburger Toggle Script -->
+  <!-- Mobile Nav Toggle & Scope Pre-Selector -->
   <script>
     (function () {
       const hamburger = document.getElementById('hamburger-menu');
@@ -1025,6 +1054,13 @@
         });
       }
     })();
+
+    function selectScope(scopeValue) {
+      const dropdown = document.getElementById('project-type');
+      if (dropdown) {
+        dropdown.value = scopeValue;
+      }
+    }
   </script>
 
 </body>
